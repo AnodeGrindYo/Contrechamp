@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#171916">
+  <meta name="description" content="Catalogue numérique CONTRECHAMP. Parcourez les ouvrages par thème et téléchargez-les.">
+  <title>CONTRECHAMP — Bibliothèque</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="wordmark" href="./" aria-label="Contrechamp, accueil">CONTRECHAMP<span class="wordmark-dot">.</span></a>
+    <a class="top-link" href="#catalogue">Bibliothèque <span aria-hidden="true">↘</span></a>
+  </header>
+
+  <main>
+    <section class="intro" aria-labelledby="page-title">
+      <div class="eyebrow"><span class="eyebrow-line"></span> BIBLIOTHÈQUE NUMÉRIQUE</div>
+      <h1 id="page-title">CONTRE<br><span>CHAMP</span></h1>
+      <div class="intro-bottom">
+        <p>Une collection de livres à explorer, à lire et à partager.</p>
+        <div class="total-block"><strong id="total-count">56</strong><span>OUVRAGES</span></div>
+      </div>
+    </section>
+
+    <section class="catalogue" id="catalogue" aria-labelledby="catalogue-title">
+      <div class="section-head">
+        <div><div class="eyebrow">LES OUVRAGES</div><h2 id="catalogue-title">La bibliothèque</h2></div>
+        <p class="result-count" id="result-count" aria-live="polite">56 ouvrages</p>
+      </div>
+
+      <div class="tools">
+        <label class="search-wrap">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="search" type="search" placeholder="Rechercher un titre, un auteur…" autocomplete="off" aria-label="Rechercher un titre ou un auteur">
+          <kbd>/</kbd>
+        </label>
+        <button class="filter-toggle" id="filter-toggle" type="button" aria-expanded="false" aria-controls="filters">
+          <span>Filtres</span><span class="filter-count" id="filter-count">0</span><span aria-hidden="true">＋</span>
+        </button>
+      </div>
+
+      <div class="filters" id="filters">
+        <label class="filter-field"><span>CATÉGORIE</span><select id="category-filter"><option value="">Toutes les catégories</option></select></label>
+        <label class="filter-field"><span>NIVEAU</span><select id="level-filter"><option value="">Tous les niveaux</option></select></label>
+        <label class="filter-field"><span>FORMAT</span><select id="format-filter"><option value="">Tous les formats</option><option value="EPUB">EPUB</option><option value="PDF">PDF</option></select></label>
+        <button class="reset-button" id="reset" type="button">Réinitialiser <span aria-hidden="true">↺</span></button>
+      </div>
+
+      <div class="active-category" id="active-category" hidden></div>
+      <div class="book-list" id="book-list" aria-live="polite"></div>
+      <div class="empty-state" id="empty-state" hidden>
+        <span class="empty-mark">∅</span><h3>Aucun ouvrage trouvé</h3><p>Modifiez votre recherche ou vos filtres.</p>
+        <button class="reset-button" id="empty-reset" type="button">Effacer les filtres ↺</button>
+      </div>
+    </section>
+
+    <section class="categories-section" aria-labelledby="categories-title">
+      <div class="section-head"><div><div class="eyebrow">PARCOURIR</div><h2 id="categories-title">Les catégories</h2></div></div>
+      <div class="category-grid" id="category-grid"></div>
+    </section>
+  </main>
+
+  <footer><a class="wordmark footer-mark" href="./">CONTRECHAMP<span class="wordmark-dot">.</span></a><span>Bibliothèque numérique</span><a href="#catalogue">Retour en haut ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
