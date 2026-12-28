@@ -295,20 +295,6 @@
       "description": "Analyse des liens entre intérêts économiques et fascisme."
     },
     {
-      "id": 13,
-      "title": "google_dorks_livres_education",
-      "file": "livres/13-google-dorks-livres-education.pdf",
-      "format": "PDF",
-      "originalFile": "google_dorks_livres_education.pdf",
-      "author": "",
-      "categories": [
-        "Éducation et apprentissage"
-      ],
-      "primaryCategory": "Éducation et apprentissage",
-      "level": "Intermédiaire",
-      "description": "Document de référence consacré aux recherches avancées et aux ressources éducatives."
-    },
-    {
       "id": 14,
       "title": "Impossible ici",
       "file": "livres/14-impossible-ici.epub",
