@@ -2,12 +2,6 @@
 
 Bibliothèque numérique statique, pensée pour le smartphone. Aucun serveur ni installation n'est nécessaire.
 
-## Publication sur GitHub Pages
-
-1. Créez un dépôt GitHub (par exemple `contrechamp`).
-2. Décompressez cette archive et ajoutez **tout le contenu** à la racine du dépôt (`index.html`, `style.css`, `script.js`, `data/`, `livres/`).
-3. Dans **Settings → Pages**, choisissez **Deploy from a branch**, sélectionnez `main` et `/ (root)`, puis enregistrez.
-4. Ouvrez l'adresse GitHub Pages indiquée par GitHub. Le site fonctionne aussi dans un sous-répertoire de projet.
 
 ## Utilisation
 
