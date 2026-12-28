@@ -905,6 +905,38 @@
       "primaryCategory": "Économie et capitalisme",
       "level": "Accessible",
       "description": "Synthèse historique sur la longue évolution des inégalités et leur réduction."
-    }
+    },
+    {
+    "id": 57,
+    "title": "Espèce de facho ! Études sur la personnalité autoritaire",
+    "file": "livres/57-espece-de-facho-etude-personnalite-autoritaire-hackso.pdf",
+    "format": "PDF",
+    "originalFile": "espece-de-facho-etude-personnalite-autoritaire-hackso.pdf",
+    "author": "Viciss Hackso",
+    "categories": [
+      "Psychologie sociale",
+      "Sociologie",
+      "Science politique"
+    ],
+    "primaryCategory": "Psychologie sociale",
+    "level": "Intermédiaire",
+    "description": "Étude de la personnalité autoritaire à travers les recherches d'Adorno et de ses collaborateurs : potentiel fasciste, ethnocentrisme, antisémitisme, soumission à l'autorité, agressivité autoritaire et critiques des méthodes de mesure."
+  },
+  {
+    "id": 58,
+    "title": "En toute puissance : Manuel d'autodétermination radicale",
+    "file": "livres/58-ETP_v2.0-2.epub",
+    "format": "PDF",
+    "originalFile": "ETP.ebook2_-2.pdf",
+    "author": "Viciss Hackso",
+    "categories": [
+      "Psychologie sociale",
+      "Psychologie",
+      "Sociologie"
+    ],
+    "primaryCategory": "Psychologie sociale",
+    "level": "Intermédiaire",
+    "description": "Ouvrage consacré à l'autodétermination et aux mécanismes psychologiques et sociaux qui influencent nos comportements. Explore notamment la théorie de l'autodétermination, la motivation, la domination sociale, l'autoritarisme, la compassion et les moyens de transformer les environnements sociaux."
+  }
   ]
 }
