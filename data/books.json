@@ -49,7 +49,8 @@
         53,
         39,
         26,
-        33
+        33,
+        66
       ]
     },
     {
@@ -87,7 +88,8 @@
         4,
         7,
         8,
-        48
+        48,
+        66
       ]
     },
     {
@@ -1048,6 +1050,22 @@
       "primaryCategory": "Philosophie et épistémologie",
       "level": "Exigeant",
       "description": "Ouvrage majeur de philosophie de l'esprit consacré au problème difficile de la conscience. David Chalmers examine pourquoi les processus physiques et cognitifs s'accompagnent d'une expérience subjective, et défend la nécessité d'une théorie fondamentale de la conscience, en discutant notamment du fonctionnalisme et de la possibilité de réalisations non biologiques."
-    }
+    },
+    {
+  "id": 66,
+  "title": "La rébellion zapatiste : Insurrection indienne et résistance planétaire",
+  "file": "livres/66-la-rebellion-zapatiste-insurrection-indienne-et-resistance-planetaire.epub",
+  "format": "EPUB",
+  "originalFile": "66-La rébellion zapatiste (Jérôme Baschet).epub",
+  "author": "Jérôme Baschet",
+  "categories": [
+    "Sociologie et rapports sociaux",
+    "Science politique",
+    "Résistance et désobéissance civile"
+  ],
+  "primaryCategory": "Science politique",
+  "level": "Intermédiaire",
+  "description": "Étude historique et sociopolitique du mouvement zapatiste au Chiapas. Analyse ses origines dans les luttes paysannes et indigènes, sa critique du capitalisme néolibéral et des formes révolutionnaires traditionnelles, ainsi que son projet d'autonomie, d'auto-organisation et de pouvoir politique construit par la base. Explore une expérience concrète d'émancipation fondée sur la démocratie collective, la dignité et la résistance."
+}
   ]
 }
