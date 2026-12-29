@@ -937,6 +937,66 @@
     "primaryCategory": "Psychologie sociale",
     "level": "Intermédiaire",
     "description": "Ouvrage consacré à l'autodétermination et aux mécanismes psychologiques et sociaux qui influencent nos comportements. Explore notamment la théorie de l'autodétermination, la motivation, la domination sociale, l'autoritarisme, la compassion et les moyens de transformer les environnements sociaux."
+  },
+  {
+    "id": 59,
+    "title": "La politique sexuelle de la viande : Une théorie critique féministe végétarienne",
+    "file": "livres/59-la-politique-sexuelle-de-la-viande-une-theorie-critique-feministe-vegetarienne.pdf",
+    "format": "PDF",
+    "originalFile": "59-La politique sexuelle de la viande Une théorie critique féministe végétarienne (Carol J. Adams).pdf",
+    "author": "Carol J. Adams",
+    "categories": [
+      "Sociologie et rapports sociaux"
+    ],
+    "primaryCategory": "Sociologie et rapports sociaux",
+    "level": "Intermédiaire",
+    "description": "Essai fondateur de la théorie critique féministe végétarienne. Carol J. Adams analyse les liens entre patriarcat, domination masculine, exploitation animale et consommation de viande. Elle développe notamment le concept de « référent absent », qui désigne le processus culturel par lequel l'animal vivant disparaît derrière le produit alimentaire. L'ouvrage étudie les mécanismes d'objectification et de fragmentation des corps, ainsi que les représentations culturelles associant virilité, pouvoir et consommation de viande. Il met en évidence les convergences entre domination des femmes et exploitation des animaux."
+  },
+  {
+    "id": 60,
+    "title": "Les cinq sexes",
+    "file": "livres/60-les-cinq-sexes.epub",
+    "format": "EPUB",
+    "originalFile": "60-Les cinq sexes (Anne Fausto-Sterling).epub",
+    "author": "Anne Fausto-Sterling",
+    "categories": [
+      "Sociologie et rapports sociaux",
+      "Philosophie et épistémologie"
+    ],
+    "primaryCategory": "Sociologie et rapports sociaux",
+    "level": "Accessible",
+    "description": "Essai de la biologiste Anne Fausto-Sterling qui remet en question la classification traditionnelle de l'humanité en deux sexes strictement distincts. À partir de l'étude des variations intersexes et des caractéristiques biologiques du sexe, l'autrice examine les limites des catégories binaires et le rôle des pratiques médicales, des conventions sociales et des normes culturelles dans la définition des corps. Elle interroge les rapports entre sexe biologique, genre et construction sociale des catégories scientifiques, et montre comment les représentations culturelles influencent la manière dont la science décrit et classe les corps humains."
+  },
+  {
+    "id": 61,
+    "title": "La dette publique : Précis d'économie citoyenne",
+    "file": "livres/61-la-dette-publique-precis-d-economie-citoyenne.pdf",
+    "format": "PDF",
+    "originalFile": "La dette publique (Eric Berr).pdf",
+    "author": "Éric Berr",
+    "categories": [
+      "Économie et capitalisme",
+      "Politique, démocratie et pouvoir"
+    ],
+    "primaryCategory": "Économie et capitalisme",
+    "level": "Accessible",
+    "description": "Ouvrage collectif des Économistes atterrés consacré aux mécanismes de la dette publique et à leur rôle dans l'économie et les rapports de pouvoir. Les auteurs déconstruisent plusieurs idées reçues, notamment l'idée selon laquelle la dette constituerait nécessairement un fardeau pour les générations futures ou prouverait que l'État vit au-dessus de ses moyens. Ils expliquent le fonctionnement du budget de l'État, les modalités de financement de la dette, les limites du ratio dette/PIB et la distinction entre dette publique et déficit. L'ouvrage examine également les rapports entre dette, marchés financiers, inégalités et politiques d'austérité, et présente des alternatives économiques et budgétaires."
+  },
+  {
+    "id": 62,
+    "title": "Le discours « néo-réactionnaire »",
+    "file": "livres/62-le-discours-neo-reactionnaire.epub",
+    "format": "MOBI",
+    "originalFile": "Le discours « néo-réactionnaire » (Pascal Durand  Sarah Sindaco).mobi",
+    "author": "Pascal Durand et Sarah Sindaco (dir.)",
+    "categories": [
+      "Histoire, fascisme et nazisme",
+      "Politique, démocratie et pouvoir",
+      "Sociologie et rapports sociaux"
+    ],
+    "primaryCategory": "Politique, démocratie et pouvoir",
+    "level": "Exigeant",
+    "description": "Ouvrage collectif consacré à l'émergence et aux caractéristiques du discours néo-réactionnaire dans l'espace intellectuel et médiatique français depuis le début des années 2000. Les contributions analysent la diversité des écrivains, philosophes, historiens et personnalités médiatiques associés à cette nébuleuse, ainsi que les convergences idéologiques qui peuvent les rapprocher : critique de Mai 68, rejet de certaines évolutions sociétales, dénonciation du politiquement correct, contestation de l'antiracisme et représentation d'une majorité prétendument opprimée par les normes dominantes. L'ouvrage examine les stratégies discursives, les registres rhétoriques et les constructions idéologiques du conservatisme contemporain, tout en prenant en compte la diversité des positions regroupées sous cette appellation."
   }
   ]
 }
