@@ -39,7 +39,9 @@
         43,
         49,
         56,
-        67
+        67,
+        69,
+        75
       ]
     },
     {
@@ -51,7 +53,11 @@
         39,
         26,
         33,
-        66
+        66,
+        68,
+        69,
+        70,
+        71
       ]
     },
     {
@@ -69,7 +75,10 @@
         21,
         19,
         23,
-        67
+        67,
+        72,
+        73,
+        74
       ]
     },
     {
@@ -82,7 +91,10 @@
         36,
         40,
         21,
-        67
+        67,
+        72,
+        73,
+        75
       ]
     },
     {
@@ -1055,36 +1067,152 @@
       "description": "Ouvrage majeur de philosophie de l'esprit consacré au problème difficile de la conscience. David Chalmers examine pourquoi les processus physiques et cognitifs s'accompagnent d'une expérience subjective, et défend la nécessité d'une théorie fondamentale de la conscience, en discutant notamment du fonctionnalisme et de la possibilité de réalisations non biologiques."
     },
     {
-  "id": 66,
-  "title": "La rébellion zapatiste : Insurrection indienne et résistance planétaire",
-  "file": "livres/66-la-rebellion-zapatiste-insurrection-indienne-et-resistance-planetaire.epub",
-  "format": "EPUB",
-  "originalFile": "66-La rébellion zapatiste (Jérôme Baschet).epub",
-  "author": "Jérôme Baschet",
-  "categories": [
-    "Sociologie et rapports sociaux",
-    "Science politique",
-    "Résistance et désobéissance civile"
-  ],
-  "primaryCategory": "Science politique",
-  "level": "Intermédiaire",
-  "description": "Étude historique et sociopolitique du mouvement zapatiste au Chiapas. Analyse ses origines dans les luttes paysannes et indigènes, sa critique du capitalisme néolibéral et des formes révolutionnaires traditionnelles, ainsi que son projet d'autonomie, d'auto-organisation et de pouvoir politique construit par la base. Explore une expérience concrète d'émancipation fondée sur la démocratie collective, la dignité et la résistance."
-},
-{
-  "id": 67,
-  "title": "The Nerd Reich: Silicon Valley Fascism and the War on Democracy",
-  "file": "livres/67-the-nerd-reich-silicon-valley-fascism-and-the-war-on-democracy.epub",
-  "format": "EPUB",
-  "originalFile": "67-The Nerd Reich Silicon Valley Fascism and the War on Democracy (Gil Durán).epub",
-  "author": "Gil Durán",
-  "categories": [
-    "Politique, démocratie et pouvoir",
-    "Histoire, fascisme et nazisme",
-    "Économie et capitalisme"
-  ],
-  "primaryCategory": "Politique, démocratie et pouvoir",
-  "level": "Intermédiaire",
-  "description": "Enquête sur les réseaux d'influence, les idéologies autoritaires et les ambitions politiques des élites de la Silicon Valley. Examine les liens entre milliardaires de la technologie, courants néoréactionnaires, extrême droite et projets de transformation radicale du pouvoir politique. Analyse comment la concentration du capital, les plateformes numériques et les nouvelles technologies peuvent servir des stratégies de remise en cause de la démocratie."
-}
+      "id": 66,
+      "title": "La rébellion zapatiste : Insurrection indienne et résistance planétaire",
+      "file": "livres/66-la-rebellion-zapatiste-insurrection-indienne-et-resistance-planetaire.epub",
+      "format": "EPUB",
+      "originalFile": "66-La rébellion zapatiste (Jérôme Baschet).epub",
+      "author": "Jérôme Baschet",
+      "categories": [
+        "Sociologie et rapports sociaux",
+        "Science politique",
+        "Résistance et désobéissance civile"
+      ],
+      "primaryCategory": "Science politique",
+      "level": "Intermédiaire",
+      "description": "Étude historique et sociopolitique du mouvement zapatiste au Chiapas. Analyse ses origines dans les luttes paysannes et indigènes, sa critique du capitalisme néolibéral et des formes révolutionnaires traditionnelles, ainsi que son projet d'autonomie, d'auto-organisation et de pouvoir politique construit par la base. Explore une expérience concrète d'émancipation fondée sur la démocratie collective, la dignité et la résistance."
+    },
+    {
+      "id": 67,
+      "title": "The Nerd Reich: Silicon Valley Fascism and the War on Democracy",
+      "file": "livres/67-the-nerd-reich-silicon-valley-fascism-and-the-war-on-democracy.epub",
+      "format": "EPUB",
+      "originalFile": "67-The Nerd Reich Silicon Valley Fascism and the War on Democracy (Gil Durán).epub",
+      "author": "Gil Durán",
+      "categories": [
+        "Politique, démocratie et pouvoir",
+        "Histoire, fascisme et nazisme",
+        "Économie et capitalisme"
+      ],
+      "primaryCategory": "Politique, démocratie et pouvoir",
+      "level": "Intermédiaire",
+      "description": "Enquête sur les réseaux d'influence, les idéologies autoritaires et les ambitions politiques des élites de la Silicon Valley. Examine les liens entre milliardaires de la technologie, courants néoréactionnaires, extrême droite et projets de transformation radicale du pouvoir politique. Analyse comment la concentration du capital, les plateformes numériques et les nouvelles technologies peuvent servir des stratégies de remise en cause de la démocratie."
+    },
+    {
+      "id": 68,
+      "title": "Foundations of Human Sociality: Economic Experiments and Ethnographic Evidence from Fifteen Small-Scale Societies",
+      "file": "livres/68-foundations-of-human-sociality.pdf",
+      "format": "PDF",
+      "originalFile": "68-Foundations of Human Sociality.pdf",
+      "author": "Joseph Henrich et al. (dir.)",
+      "categories": [
+        "Sociologie et rapports sociaux"
+      ],
+      "primaryCategory": "Sociologie et rapports sociaux",
+      "level": "Exigeant",
+      "description": "Ouvrage collectif qui confronte les prédictions des modèles économiques de la coopération à des expériences et à des données ethnographiques recueillies dans quinze sociétés de petite échelle. Il étudie notamment la réciprocité, l'équité, les normes sociales et la diversité des comportements coopératifs selon les contextes culturels."
+    },
+    {
+      "id": 69,
+      "title": "A Cooperative Species: Human Reciprocity and Its Evolution",
+      "file": "livres/69-a-cooperative-species-human-reciprocity-and-its-evolution.pdf",
+      "format": "PDF",
+      "originalFile": "69-A Cooperative Species_ Human Reciprocity and Its Evolution  .pdf",
+      "author": "Samuel Bowles et Herbert Gintis",
+      "categories": [
+        "Économie et capitalisme",
+        "Sociologie et rapports sociaux"
+      ],
+      "primaryCategory": "Sociologie et rapports sociaux",
+      "level": "Exigeant",
+      "description": "Analyse interdisciplinaire de l'évolution de la coopération humaine. Samuel Bowles et Herbert Gintis examinent comment la réciprocité, les normes sociales, la punition des comportements opportunistes et la sélection à plusieurs niveaux ont pu favoriser des formes de coopération dépassant les seuls intérêts individuels immédiats."
+    },
+    {
+      "id": 70,
+      "title": "Pourquoi nous coopérons",
+      "file": "livres/70-pourquoi-nous-cooperons.epub",
+      "format": "EPUB",
+      "originalFile": "70-Pourquoi nous coopérons.epub",
+      "author": "Frans de Waal",
+      "categories": [
+        "Sociologie et rapports sociaux"
+      ],
+      "primaryCategory": "Sociologie et rapports sociaux",
+      "level": "Très accessible",
+      "description": "À partir de l'observation des primates et d'autres travaux sur le comportement animal, Frans de Waal explore les origines évolutives de l'empathie, de l'entraide, de la réciprocité et de la coopération. Il remet en question l'idée selon laquelle l'intérêt personnel et la compétition suffiraient à expliquer les comportements sociaux."
+    },
+    {
+      "id": 71,
+      "title": "The Age of Empathy: Nature's Lessons for a Kinder Society",
+      "file": "livres/71-the-age-of-empathy-natures-lessons-for-a-kinder-society.epub",
+      "format": "EPUB",
+      "originalFile": "71-The Age of Empathy Natures Lessons for a Kinder Society (de Waal, Frans).epub",
+      "author": "Frans de Waal",
+      "categories": [
+        "Sociologie et rapports sociaux"
+      ],
+      "primaryCategory": "Sociologie et rapports sociaux",
+      "level": "Accessible",
+      "description": "Frans de Waal mobilise l'éthologie, l'évolution et l'observation des primates pour examiner l'empathie, la solidarité et les comportements prosociaux. Il conteste l'opposition simpliste entre une nature humaine nécessairement égoïste et une société qui devrait seule imposer la coopération."
+    },
+    {
+      "id": 72,
+      "title": "Les origines du totalitarisme ; Eichmann à Jérusalem",
+      "file": "livres/72-les-origines-du-totalitarisme-eichmann-a-jerusalem.epub",
+      "format": "EPUB",
+      "originalFile": "72-Les origines du totalitarisme, Eichmann à Jérusalem (Hannah Arendt).epub",
+      "author": "Hannah Arendt",
+      "categories": [
+        "Histoire, fascisme et nazisme",
+        "Politique, démocratie et pouvoir"
+      ],
+      "primaryCategory": "Histoire, fascisme et nazisme",
+      "level": "Exigeant",
+      "description": "Réunit deux ouvrages majeurs de Hannah Arendt. Les Origines du totalitarisme étudie les conditions historiques et idéologiques ayant rendu possibles les régimes totalitaires, notamment l'antisémitisme, l'impérialisme et les mouvements totalitaires. Eichmann à Jérusalem examine le procès d'Adolf Eichmann, la responsabilité individuelle et la notion de « banalité du mal »."
+    },
+    {
+      "id": 73,
+      "title": "L'imaginaire national : Réflexions sur l'origine et l'essor du nationalisme",
+      "file": "livres/73-l-imaginaire-national-reflexions-sur-l-origine-et-l-essor-du-nationalisme.pdf",
+      "format": "PDF",
+      "originalFile": "73-Limaginaire national Réflexions sur lorigine et lessor du nationalisme (Benedict Richard OGorman Anderson etc.).pdf",
+      "author": "Benedict Anderson",
+      "categories": [
+        "Histoire, fascisme et nazisme",
+        "Politique, démocratie et pouvoir"
+      ],
+      "primaryCategory": "Politique, démocratie et pouvoir",
+      "level": "Exigeant",
+      "description": "Étude historique et théorique de la formation des nations et du nationalisme. Benedict Anderson développe le concept de « communauté imaginée » : la nation est une construction collective rendue possible par des conditions historiques, culturelles et matérielles, notamment la diffusion de l'imprimé et des langues vernaculaires."
+    },
+    {
+      "id": 74,
+      "title": "The Invention of Tradition",
+      "file": "livres/74-the-invention-of-tradition.epub",
+      "format": "EPUB",
+      "originalFile": "74-The Invention of Tradition (Canto Classics) (E. J. Hobsbawm).epub",
+      "author": "Eric Hobsbawm et Terence Ranger (dir.)",
+      "categories": [
+        "Histoire, fascisme et nazisme"
+      ],
+      "primaryCategory": "Histoire, fascisme et nazisme",
+      "level": "Exigeant",
+      "description": "Ouvrage collectif d'histoire qui étudie la manière dont des traditions présentées comme anciennes et immémoriales sont parfois construites, codifiées ou réinventées à l'époque moderne. Les contributions analysent le rôle de ces traditions dans la légitimation des institutions, la fabrication des identités collectives et la consolidation des pouvoirs."
+    },
+    {
+      "id": 75,
+      "title": "Théorie des jeux pour l'économie et la politique",
+      "file": "livres/75-theorie-des-jeux-pour-l-economie-et-la-politique.epub",
+      "format": "EPUB",
+      "originalFile": "75-Théorie-des-jeux-pour-l_économie-et-la-politique.epub",
+      "author": "Hervé Moulin",
+      "categories": [
+        "Économie et capitalisme",
+        "Politique, démocratie et pouvoir"
+      ],
+      "primaryCategory": "Politique, démocratie et pouvoir",
+      "level": "Exigeant",
+      "description": "Présentation des concepts fondamentaux de la théorie des jeux et de leurs applications à l'économie et à la politique. Hervé Moulin étudie notamment les stratégies, les situations de conflit et de coopération, les équilibres de Nash et les méthodes de partage, avec une approche conçue pour rester accessible aux non-spécialistes malgré la formalisation mathématique."
+    }
   ]
 }
