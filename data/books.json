@@ -41,7 +41,8 @@
         56,
         67,
         69,
-        75
+        75,
+        76
       ]
     },
     {
@@ -57,7 +58,8 @@
         68,
         69,
         70,
-        71
+        71,
+        76
       ]
     },
     {
@@ -1213,6 +1215,21 @@
       "primaryCategory": "Politique, démocratie et pouvoir",
       "level": "Exigeant",
       "description": "Présentation des concepts fondamentaux de la théorie des jeux et de leurs applications à l'économie et à la politique. Hervé Moulin étudie notamment les stratégies, les situations de conflit et de coopération, les équilibres de Nash et les méthodes de partage, avec une approche conçue pour rester accessible aux non-spécialistes malgré la formalisation mathématique."
-    }
+    },
+    {
+  "id": 76,
+  "title": "Free Innovation",
+  "file": "76-Free Innovation.pdf",
+  "format": "PDF",
+  "originalFile": "Free Innovation.pdf",
+  "author": "Eric von Hippel",
+  "categories": [
+    "Économie et capitalisme",
+    "Sociologie et rapports sociaux"
+  ],
+  "primaryCategory": "Économie et capitalisme",
+  "level": "Intermédiaire",
+  "description": "Ouvrage de référence en économie de l’innovation consacré aux innovations libres, développées par des individus et des communautés en dehors des mécanismes traditionnels du marché. Eric von Hippel montre que des millions de personnes conçoivent et améliorent bénévolement des produits, des logiciels et des procédés, puis partagent gratuitement leurs innovations. Analyse les motivations non financières des innovateurs, les mécanismes de diffusion des connaissances et la manière dont les entreprises peuvent exploiter commercialement ces créations. Remet en question l'idée selon laquelle l'innovation dépend nécessairement de l'investissement privé, de la propriété intellectuelle et de la recherche du profit."
+}
   ]
 }
