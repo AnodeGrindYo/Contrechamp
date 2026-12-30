@@ -38,7 +38,8 @@
         33,
         43,
         49,
-        56
+        56,
+        67
       ]
     },
     {
@@ -67,7 +68,8 @@
         40,
         21,
         19,
-        23
+        23,
+        67
       ]
     },
     {
@@ -79,7 +81,8 @@
         31,
         36,
         40,
-        21
+        21,
+        67
       ]
     },
     {
@@ -1066,6 +1069,22 @@
   "primaryCategory": "Science politique",
   "level": "Intermédiaire",
   "description": "Étude historique et sociopolitique du mouvement zapatiste au Chiapas. Analyse ses origines dans les luttes paysannes et indigènes, sa critique du capitalisme néolibéral et des formes révolutionnaires traditionnelles, ainsi que son projet d'autonomie, d'auto-organisation et de pouvoir politique construit par la base. Explore une expérience concrète d'émancipation fondée sur la démocratie collective, la dignité et la résistance."
+},
+{
+  "id": 67,
+  "title": "The Nerd Reich: Silicon Valley Fascism and the War on Democracy",
+  "file": "livres/67-the-nerd-reich-silicon-valley-fascism-and-the-war-on-democracy.epub",
+  "format": "EPUB",
+  "originalFile": "67-The Nerd Reich Silicon Valley Fascism and the War on Democracy (Gil Durán).epub",
+  "author": "Gil Durán",
+  "categories": [
+    "Politique, démocratie et pouvoir",
+    "Histoire, fascisme et nazisme",
+    "Économie et capitalisme"
+  ],
+  "primaryCategory": "Politique, démocratie et pouvoir",
+  "level": "Intermédiaire",
+  "description": "Enquête sur les réseaux d'influence, les idéologies autoritaires et les ambitions politiques des élites de la Silicon Valley. Examine les liens entre milliardaires de la technologie, courants néoréactionnaires, extrême droite et projets de transformation radicale du pouvoir politique. Analyse comment la concentration du capital, les plateformes numériques et les nouvelles technologies peuvent servir des stratégies de remise en cause de la démocratie."
 }
   ]
 }
