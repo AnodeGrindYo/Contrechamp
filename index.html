@@ -11,7 +11,10 @@
 <body>
   <header class="topbar">
     <a class="wordmark" href="./" aria-label="Contrechamp, accueil">CONTRECHAMP<span class="wordmark-dot">.</span></a>
-    <a class="top-link" href="#catalogue">Bibliothèque <span aria-hidden="true">↘</span></a>
+    <nav class="top-nav" aria-label="Navigation principale">
+      <a class="top-link" href="#catalogue">Bibliothèque <span aria-hidden="true">↘</span></a>
+      <a class="top-link" href="#methode">Méthode <span aria-hidden="true">↘</span></a>
+    </nav>
   </header>
 
   <main>
@@ -19,7 +22,7 @@
       <div class="eyebrow"><span class="eyebrow-line"></span> BIBLIOTHÈQUE NUMÉRIQUE</div>
       <h1 id="page-title">CONTRE<br><span>CHAMP</span></h1>
       <div class="intro-bottom">
-        <p>Une collection de livres à explorer, à lire et à partager.</p>
+        <p>Une collection de livres à explorer, à lire et à partager.<br><span class="intro-note">Des ouvrages documentés, des auteurs contextualisés, des sources consultables.</span></p>
         <div class="total-block"><strong id="total-count">56</strong><span>OUVRAGES</span></div>
       </div>
     </section>
@@ -45,6 +48,7 @@
         <label class="filter-field"><span>CATÉGORIE</span><select id="category-filter"><option value="">Toutes les catégories</option></select></label>
         <label class="filter-field"><span>NIVEAU</span><select id="level-filter"><option value="">Tous les niveaux</option></select></label>
         <label class="filter-field"><span>FORMAT</span><select id="format-filter"><option value="">Tous les formats</option><option value="EPUB">EPUB</option><option value="PDF">PDF</option></select></label>
+        <label class="filter-field"><span>TYPE D’OUVRAGE</span><select id="recognition-filter"><option value="">Tous les types</option></select></label>
         <button class="reset-button" id="reset" type="button">Réinitialiser <span aria-hidden="true">↺</span></button>
       </div>
 
@@ -59,6 +63,13 @@
     <section class="categories-section" aria-labelledby="categories-title">
       <div class="section-head"><div><div class="eyebrow">PARCOURIR</div><h2 id="categories-title">Les catégories</h2></div></div>
       <div class="category-grid" id="category-grid"></div>
+    </section>
+
+    <section class="method-section" id="methode" aria-labelledby="method-title">
+      <div class="section-head"><div><div class="eyebrow">TRANSPARENCE ÉDITORIALE</div><h2 id="method-title">Comment lire ce catalogue</h2></div></div>
+      <p class="method-intro">CONTRECHAMP distingue la compétence documentée des auteurs de la reconnaissance propre à chaque ouvrage. La notoriété d’une personne ne constitue pas, à elle seule, une preuve de qualité ou de reconnaissance d’un livre.</p>
+      <div class="method-grid" id="method-grid"></div>
+      <div class="audit-summary" id="audit-summary"></div>
     </section>
   </main>
 

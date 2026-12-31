@@ -1,0 +1,1235 @@
+{
+  "categories": [
+    {
+      "name": "Conscience et neurosciences",
+      "bookIds": [
+        1,
+        11,
+        29,
+        30,
+        35,
+        63,
+        64,
+        65
+      ]
+    },
+    {
+      "name": "Philosophie et épistémologie",
+      "bookIds": [
+        5,
+        20,
+        50,
+        47,
+        17,
+        63,
+        64,
+        65
+      ]
+    },
+    {
+      "name": "Économie et capitalisme",
+      "bookIds": [
+        2,
+        6,
+        10,
+        15,
+        26,
+        28,
+        33,
+        43,
+        49,
+        56,
+        67,
+        69,
+        75,
+        76
+      ]
+    },
+    {
+      "name": "Sociologie et rapports sociaux",
+      "bookIds": [
+        3,
+        18,
+        53,
+        39,
+        26,
+        33,
+        66,
+        68,
+        69,
+        70,
+        71,
+        76
+      ]
+    },
+    {
+      "name": "Histoire, fascisme et nazisme",
+      "bookIds": [
+        12,
+        16,
+        36,
+        37,
+        38,
+        45,
+        51,
+        52,
+        40,
+        21,
+        19,
+        23,
+        67,
+        72,
+        73,
+        74
+      ]
+    },
+    {
+      "name": "Politique, démocratie et pouvoir",
+      "bookIds": [
+        8,
+        14,
+        48,
+        31,
+        36,
+        40,
+        21,
+        67,
+        72,
+        73,
+        75
+      ]
+    },
+    {
+      "name": "Résistance et désobéissance civile",
+      "bookIds": [
+        4,
+        7,
+        8,
+        48,
+        66
+      ]
+    },
+    {
+      "name": "Éducation et apprentissage",
+      "bookIds": [
+        9,
+        47,
+        13
+      ]
+    },
+    {
+      "name": "Littérature et dystopies",
+      "bookIds": [
+        22,
+        24,
+        25,
+        27,
+        32,
+        34,
+        41,
+        42,
+        46,
+        54,
+        55
+      ]
+    },
+    {
+      "name": "Travail, organisation et pouvoir",
+      "bookIds": [
+        44,
+        16,
+        37,
+        18
+      ]
+    }
+  ],
+  "levels": [
+    "Très accessible",
+    "Accessible",
+    "Intermédiaire",
+    "Exigeant"
+  ],
+  "books": [
+    {
+      "id": 1,
+      "title": "Being You - A New Science of Consciousness",
+      "file": "livres/01-being-you-a-new-science-of-consciousness.epub",
+      "format": "EPUB",
+      "originalFile": "Being You - A New Science of Consciousness.epub",
+      "author": "Anil Seth",
+      "categories": [
+        "Conscience et neurosciences"
+      ],
+      "primaryCategory": "Conscience et neurosciences",
+      "level": "Exigeant",
+      "description": "Une exploration scientifique de la conscience et de l’expérience subjective."
+    },
+    {
+      "id": 2,
+      "title": "Capital et idéologie",
+      "file": "livres/02-capital-et-ideologie.epub",
+      "format": "EPUB",
+      "originalFile": "Capital et idéologie (Thomas Piketty) .epub",
+      "author": "Thomas Piketty",
+      "categories": [
+        "Économie et capitalisme"
+      ],
+      "primaryCategory": "Économie et capitalisme",
+      "level": "Exigeant",
+      "description": "Analyse historique des régimes d’inégalité et des justifications idéologiques qui les accompagnent."
+    },
+    {
+      "id": 3,
+      "title": "Classer, dominer",
+      "file": "livres/03-classer-dominer.epub",
+      "format": "EPUB",
+      "originalFile": "Classer, dominer (Delphy Christine) .epub",
+      "author": "Delphy, Christine",
+      "categories": [
+        "Sociologie et rapports sociaux"
+      ],
+      "primaryCategory": "Sociologie et rapports sociaux",
+      "level": "Intermédiaire",
+      "description": "Étude des mécanismes de classement social et de domination, notamment autour du genre."
+    },
+    {
+      "id": 4,
+      "title": "Comment faire tomber un dictateur quand on est seul, tout petit, et sans armes",
+      "file": "livres/04-comment-faire-tomber-un-dictateur-quand-on-est-seul-tout-petit-et-sans-armes.epub",
+      "format": "EPUB",
+      "originalFile": "Comment faire tomber un dictateur quand on est seul, tout petit, et sans armes.epub",
+      "author": "Popovic, Srdja",
+      "categories": [
+        "Résistance et désobéissance civile"
+      ],
+      "primaryCategory": "Résistance et désobéissance civile",
+      "level": "Accessible",
+      "description": "Guide pratique de stratégies non violentes pour résister à une dictature."
+    },
+    {
+      "id": 5,
+      "title": "Curiosités philosophiques : De Platon à Russell",
+      "file": "livres/05-curiosites-philosophiques-de-platon-a-russell.pdf",
+      "format": "PDF",
+      "originalFile": "Curiosités philosophiques _ De Platon à Russell.pdf",
+      "author": "",
+      "categories": [
+        "Philosophie et épistémologie"
+      ],
+      "primaryCategory": "Philosophie et épistémologie",
+      "level": "Accessible",
+      "description": "Parcours de questions et de courants philosophiques, de Platon à Russell."
+    },
+    {
+      "id": 6,
+      "title": "Déchiffrer l'économie",
+      "file": "livres/06-dechiffrer-l-economie.epub",
+      "format": "EPUB",
+      "originalFile": "Déchiffrer léconomie (Denis Clerc) .epub",
+      "author": "Denis Clerc",
+      "categories": [
+        "Économie et capitalisme"
+      ],
+      "primaryCategory": "Économie et capitalisme",
+      "level": "Accessible",
+      "description": "Introduction aux mécanismes économiques et aux grandes notions permettant de les décrypter."
+    },
+    {
+      "id": 7,
+      "title": "De la dictature à la démocratie",
+      "file": "livres/07-de-la-dictature-a-la-democratie.epub",
+      "format": "EPUB",
+      "originalFile": "De la dictature à la démocratie.epub",
+      "author": "Gene Sharp",
+      "categories": [
+        "Résistance et désobéissance civile"
+      ],
+      "primaryCategory": "Résistance et désobéissance civile",
+      "level": "Accessible",
+      "description": "Présentation d’une méthode de transition démocratique face à un régime autoritaire."
+    },
+    {
+      "id": 8,
+      "title": "De la Tyrannie",
+      "file": "livres/08-de-la-tyrannie.epub",
+      "format": "EPUB",
+      "originalFile": "De la Tyrannie.epub",
+      "author": "Histoire",
+      "categories": [
+        "Politique, démocratie et pouvoir",
+        "Résistance et désobéissance civile"
+      ],
+      "primaryCategory": "Politique, démocratie et pouvoir",
+      "level": "Très accessible",
+      "description": "Réflexion concise sur les signes avant-coureurs de l’autoritarisme et les moyens d’y résister."
+    },
+    {
+      "id": 9,
+      "title": "Des têtes bien faites",
+      "file": "livres/09-des-tetes-bien-faites.epub",
+      "format": "EPUB",
+      "originalFile": "Des têtes bien faites.epub",
+      "author": "Nicolas Gauvrit",
+      "categories": [
+        "Éducation et apprentissage"
+      ],
+      "primaryCategory": "Éducation et apprentissage",
+      "level": "Accessible",
+      "description": "Réflexion sur les façons d’apprendre, de transmettre et de développer la pensée."
+    },
+    {
+      "id": 10,
+      "title": "Deux ou trois choses que l’on ne vous dit jamais sur le capitalisme",
+      "file": "livres/10-deux-ou-trois-choses-que-l-on-ne-vous-dit-jamais-sur-le-capitalisme.epub",
+      "format": "EPUB",
+      "originalFile": "Deux ou trois choses que l’on ne vous dit jamais sur le capitalisme (Ha-Joon Chang) .epub",
+      "author": "Ha-Joon Chang",
+      "categories": [
+        "Économie et capitalisme"
+      ],
+      "primaryCategory": "Économie et capitalisme",
+      "level": "Accessible",
+      "description": "Introduction critique au fonctionnement du capitalisme et à ses idées reçues."
+    },
+    {
+      "id": 11,
+      "title": "Être soi : Une nouvelle science de la conscience",
+      "file": "livres/11-etre-soi-une-nouvelle-science-de-la-conscience.epub",
+      "format": "EPUB",
+      "originalFile": "Être soi Une nouvelle science de la conscience (Anil Seth).epub",
+      "author": "Anil Seth",
+      "categories": [
+        "Conscience et neurosciences"
+      ],
+      "primaryCategory": "Conscience et neurosciences",
+      "level": "Exigeant",
+      "description": "Présentation en français des travaux d’Anil Seth sur la conscience."
+    },
+    {
+      "id": 12,
+      "title": "Fascisme et grand capital",
+      "file": "livres/12-fascisme-et-grand-capital.pdf",
+      "format": "PDF",
+      "originalFile": "Fascisme et grand capital (Daniel Guérin) .pdf",
+      "author": "Daniel Guérin",
+      "categories": [
+        "Histoire, fascisme et nazisme"
+      ],
+      "primaryCategory": "Histoire, fascisme et nazisme",
+      "level": "Intermédiaire",
+      "description": "Analyse des liens entre intérêts économiques et fascisme."
+    },
+    {
+      "id": 14,
+      "title": "Impossible ici",
+      "file": "livres/14-impossible-ici.epub",
+      "format": "EPUB",
+      "originalFile": "Impossible ici.epub",
+      "author": "Lewis, Sinclair",
+      "categories": [
+        "Politique, démocratie et pouvoir"
+      ],
+      "primaryCategory": "Politique, démocratie et pouvoir",
+      "level": "Accessible",
+      "description": "Roman politique imaginant l’installation progressive d’un régime autoritaire aux États-Unis."
+    },
+    {
+      "id": 15,
+      "title": "Inégalités",
+      "file": "livres/15-inegalites.epub",
+      "format": "EPUB",
+      "originalFile": "Inégalités.epub",
+      "author": "Anthony B. Atkinson",
+      "categories": [
+        "Économie et capitalisme"
+      ],
+      "primaryCategory": "Économie et capitalisme",
+      "level": "Intermédiaire",
+      "description": "Ouvrage consacré aux inégalités et à leurs mécanismes."
+    },
+    {
+      "id": 16,
+      "title": "La bascule",
+      "file": "livres/16-la-bascule.epub",
+      "format": "EPUB",
+      "originalFile": "La bascule (Johann Chapoutot) .epub",
+      "author": "Johann Chapoutot",
+      "categories": [
+        "Histoire, fascisme et nazisme",
+        "Travail, organisation et pouvoir"
+      ],
+      "primaryCategory": "Histoire, fascisme et nazisme",
+      "level": "Intermédiaire",
+      "description": "Analyse historique et politique d’un basculement vers l’autoritarisme."
+    },
+    {
+      "id": 17,
+      "title": "La démocratie des crédules",
+      "file": "livres/17-la-democratie-des-credules.epub",
+      "format": "EPUB",
+      "originalFile": "La démocratie des crédules.epub",
+      "author": "Bronner, Gérald",
+      "categories": [
+        "Philosophie et épistémologie"
+      ],
+      "primaryCategory": "Philosophie et épistémologie",
+      "level": "Intermédiaire",
+      "description": "Étude des croyances, de la crédulité et de la circulation des idées dans les sociétés contemporaines."
+    },
+    {
+      "id": 18,
+      "title": "La domination policière",
+      "file": "livres/18-la-domination-policiere.epub",
+      "format": "EPUB",
+      "originalFile": "La domination policière (Mathieu Rigouste) .epub",
+      "author": "Mathieu Rigouste",
+      "categories": [
+        "Sociologie et rapports sociaux",
+        "Travail, organisation et pouvoir"
+      ],
+      "primaryCategory": "Sociologie et rapports sociaux",
+      "level": "Intermédiaire",
+      "description": "Analyse sociologique des institutions policières et des rapports de domination."
+    },
+    {
+      "id": 19,
+      "title": "La fachosphère",
+      "file": "livres/19-la-fachosphere.epub",
+      "format": "EPUB",
+      "originalFile": "La fachosphère.epub",
+      "author": "Dominique Albertini",
+      "categories": [
+        "Histoire, fascisme et nazisme"
+      ],
+      "primaryCategory": "Histoire, fascisme et nazisme",
+      "level": "Intermédiaire",
+      "description": "Enquête sur les réseaux, discours et acteurs de l’extrême droite en ligne."
+    },
+    {
+      "id": 20,
+      "title": "La formule du savoir : Une philosophie unifiée du savoir fondée sur le théorème de Bayes",
+      "file": "livres/20-la-formule-du-savoir-une-philosophie-unifiee-du-savoir-fondee-sur-le-theoreme-de-bayes.pdf",
+      "format": "PDF",
+      "originalFile": "La formule du savoir_ Une philosophie unifiée du savoir fondée sur le théorème de Bayes.pdf",
+      "author": "",
+      "categories": [
+        "Philosophie et épistémologie"
+      ],
+      "primaryCategory": "Philosophie et épistémologie",
+      "level": "Exigeant",
+      "description": "Proposition d’une approche unifiée de la connaissance fondée sur le théorème de Bayes."
+    },
+    {
+      "id": 21,
+      "title": "La grande confusion",
+      "file": "livres/21-la-grande-confusion.epub",
+      "format": "EPUB",
+      "originalFile": "La grande confusion.epub",
+      "author": "Philippe Corcuff",
+      "categories": [
+        "Histoire, fascisme et nazisme",
+        "Politique, démocratie et pouvoir"
+      ],
+      "primaryCategory": "Histoire, fascisme et nazisme",
+      "level": "Exigeant",
+      "description": "Analyse de la confusion idéologique et des recompositions politiques contemporaines."
+    },
+    {
+      "id": 22,
+      "title": "La parabole du semeur",
+      "file": "livres/22-la-parabole-du-semeur.epub",
+      "format": "EPUB",
+      "originalFile": "La parabole du semeur.epub",
+      "author": "Octavia E. Butler",
+      "categories": [
+        "Littérature et dystopies"
+      ],
+      "primaryCategory": "Littérature et dystopies",
+      "level": "Accessible",
+      "description": "Roman d’anticipation autour de l’effondrement social et de la survie."
+    },
+    {
+      "id": 23,
+      "title": "La possibilité du fascisme",
+      "file": "livres/23-la-possibilite-du-fascisme.epub",
+      "format": "EPUB",
+      "originalFile": "La possibilité du fascisme.epub",
+      "author": "Ugo PALHETA",
+      "categories": [
+        "Histoire, fascisme et nazisme"
+      ],
+      "primaryCategory": "Histoire, fascisme et nazisme",
+      "level": "Intermédiaire",
+      "description": "Essai sur les conditions politiques et sociales de la possibilité du fascisme."
+    },
+    {
+      "id": 24,
+      "title": "La route",
+      "file": "livres/24-la-route.epub",
+      "format": "EPUB",
+      "originalFile": "la route.epub",
+      "author": "McCarthy, Cormac",
+      "categories": [
+        "Littérature et dystopies"
+      ],
+      "primaryCategory": "Littérature et dystopies",
+      "level": "Accessible",
+      "description": "Récit post-apocalyptique d’un père et de son fils sur une route dévastée."
+    },
+    {
+      "id": 25,
+      "title": "La servante écarlate",
+      "file": "livres/25-la-servante-ecarlate.epub",
+      "format": "EPUB",
+      "originalFile": "La servante écarlate.epub",
+      "author": "Atwood, Margaret",
+      "categories": [
+        "Littérature et dystopies"
+      ],
+      "primaryCategory": "Littérature et dystopies",
+      "level": "Accessible",
+      "description": "Dystopie décrivant une société théocratique et le contrôle des femmes."
+    },
+    {
+      "id": 26,
+      "title": "La violence des riches",
+      "file": "livres/26-la-violence-des-riches.epub",
+      "format": "EPUB",
+      "originalFile": "La violence des riches (Michel Pinçon, Monique Pinçon-Charlot) .epub",
+      "author": "Michel Pinçon",
+      "categories": [
+        "Économie et capitalisme",
+        "Sociologie et rapports sociaux"
+      ],
+      "primaryCategory": "Économie et capitalisme",
+      "level": "Intermédiaire",
+      "description": "Étude des mécanismes de reproduction et de concentration des richesses."
+    },
+    {
+      "id": 27,
+      "title": "La zone du dehors",
+      "file": "livres/27-la-zone-du-dehors.epub",
+      "format": "EPUB",
+      "originalFile": "La zone du dehors.epub",
+      "author": "Damasio,Alain",
+      "categories": [
+        "Littérature et dystopies"
+      ],
+      "primaryCategory": "Littérature et dystopies",
+      "level": "Intermédiaire",
+      "description": "Roman d’anticipation politique autour du contrôle social et de la contestation."
+    },
+    {
+      "id": 28,
+      "title": "Le capital au XXIe siècle",
+      "file": "livres/28-le-capital-au-xxie-siecle.epub",
+      "format": "EPUB",
+      "originalFile": "Le capital au XXIe siècle (Thomas Piketty) .epub",
+      "author": "Thomas Piketty",
+      "categories": [
+        "Économie et capitalisme"
+      ],
+      "primaryCategory": "Économie et capitalisme",
+      "level": "Exigeant",
+      "description": "Analyse de la répartition des richesses et du rôle du capital dans les sociétés modernes."
+    },
+    {
+      "id": 29,
+      "title": "Le cerveau en 30 secondes : Les 50 plus grandes théories en neurosciences, expliquées en moins d'une minute",
+      "file": "livres/29-le-cerveau-en-30-secondes-les-50-plus-grandes-theories-en-neurosciences-expliquees-en-moins-d-une-mi.epub",
+      "format": "EPUB",
+      "originalFile": "Le cerveau en 30 secondes _ Les 50 plus grandes théories en neurosciences, expliquées en moins d'une minute.epub",
+      "author": "Anil Seth",
+      "categories": [
+        "Conscience et neurosciences"
+      ],
+      "primaryCategory": "Conscience et neurosciences",
+      "level": "Très accessible",
+      "description": "Présentation synthétique de grandes théories des neurosciences."
+    },
+    {
+      "id": 30,
+      "title": "Le code de la conscience",
+      "file": "livres/30-le-code-de-la-conscience.epub",
+      "format": "EPUB",
+      "originalFile": "Le code de la conscience.epub",
+      "author": "Stanislas Dehaene",
+      "categories": [
+        "Conscience et neurosciences"
+      ],
+      "primaryCategory": "Conscience et neurosciences",
+      "level": "Intermédiaire",
+      "description": "Ouvrage consacré aux théories scientifiques de la conscience."
+    },
+    {
+      "id": 31,
+      "title": "Le complot contre la France",
+      "file": "livres/31-le-complot-contre-la-france.epub",
+      "format": "EPUB",
+      "originalFile": "Le complot contre la France (Gérard Davet, Fabrice Lhomme) .epub",
+      "author": "Gérard Davet",
+      "categories": [
+        "Politique, démocratie et pouvoir"
+      ],
+      "primaryCategory": "Politique, démocratie et pouvoir",
+      "level": "Accessible",
+      "description": "Enquête journalistique sur des réseaux et stratégies politiques en France."
+    },
+    {
+      "id": 32,
+      "title": "Le meilleur des mondes",
+      "file": "livres/32-le-meilleur-des-mondes.pdf",
+      "format": "PDF",
+      "originalFile": "Le meilleur des mondes.pdf",
+      "author": "",
+      "categories": [
+        "Littérature et dystopies"
+      ],
+      "primaryCategory": "Littérature et dystopies",
+      "level": "Accessible",
+      "description": "Dystopie classique décrivant une société organisée autour du contrôle et du conditionnement."
+    },
+    {
+      "id": 33,
+      "title": "Le nouvel esprit du capitalisme",
+      "file": "livres/33-le-nouvel-esprit-du-capitalisme.pdf",
+      "format": "PDF",
+      "originalFile": "Le nouvel esprit du capitalisme.pdf",
+      "author": "",
+      "categories": [
+        "Économie et capitalisme",
+        "Sociologie et rapports sociaux"
+      ],
+      "primaryCategory": "Économie et capitalisme",
+      "level": "Exigeant",
+      "description": "Analyse des transformations du capitalisme et de ses formes de management."
+    },
+    {
+      "id": 34,
+      "title": "Les Dépossédés",
+      "file": "livres/34-les-depossedes.epub",
+      "format": "EPUB",
+      "originalFile": "Les Dépossédés.epub",
+      "author": "Steve Sem-Sandberg",
+      "categories": [
+        "Littérature et dystopies"
+      ],
+      "primaryCategory": "Littérature et dystopies",
+      "level": "Intermédiaire",
+      "description": "Roman de science-fiction explorant une société alternative et les rapports entre individu et collectif."
+    },
+    {
+      "id": 35,
+      "title": "Les deux vitesses de la pensée",
+      "file": "livres/35-les-deux-vitesses-de-la-pensee.epub",
+      "format": "EPUB",
+      "originalFile": "les deux vitesses de la pensée.epub",
+      "author": "Daniel Kahneman",
+      "categories": [
+        "Conscience et neurosciences"
+      ],
+      "primaryCategory": "Conscience et neurosciences",
+      "level": "Accessible",
+      "description": "Présentation des deux systèmes de pensée, rapide et intuitif, lent et délibératif."
+    },
+    {
+      "id": 36,
+      "title": "Les Droites extrêmes en Europe",
+      "file": "livres/36-les-droites-extremes-en-europe.epub",
+      "format": "EPUB",
+      "originalFile": "Les Droites extrêmes en Europe.epub",
+      "author": "Jean-Yves Camus, Nicolas Lebourg",
+      "categories": [
+        "Histoire, fascisme et nazisme",
+        "Politique, démocratie et pouvoir"
+      ],
+      "primaryCategory": "Histoire, fascisme et nazisme",
+      "level": "Intermédiaire",
+      "description": "Étude des droites radicales et extrêmes en Europe."
+    },
+    {
+      "id": 37,
+      "title": "Les irresponsables : qui a porté Hitler au pouvoir",
+      "file": "livres/37-les-irresponsables-qui-a-porte-hitler-au-pouvoir.epub",
+      "format": "EPUB",
+      "originalFile": "Les irresponsables  qui a porté Hitler au pouvoir  (Johann Chapoutot) .epub",
+      "author": "Johann Chapoutot",
+      "categories": [
+        "Histoire, fascisme et nazisme",
+        "Travail, organisation et pouvoir"
+      ],
+      "primaryCategory": "Histoire, fascisme et nazisme",
+      "level": "Intermédiaire",
+      "description": "Analyse des responsabilités politiques et sociales dans l’accession d’Hitler au pouvoir."
+    },
+    {
+      "id": 38,
+      "title": "Les nazis ont-ils survécu ?",
+      "file": "livres/38-les-nazis-ont-ils-survecu.epub",
+      "format": "EPUB",
+      "originalFile": "Les nazis ont-ils survécu _.epub",
+      "author": "Nicolas Lebourg",
+      "categories": [
+        "Histoire, fascisme et nazisme"
+      ],
+      "primaryCategory": "Histoire, fascisme et nazisme",
+      "level": "Intermédiaire",
+      "description": "Enquête historique sur la persistance éventuelle de réseaux nazis après 1945."
+    },
+    {
+      "id": 39,
+      "title": "Les nouveaux chiens de garde",
+      "file": "livres/39-les-nouveaux-chiens-de-garde.epub",
+      "format": "EPUB",
+      "originalFile": "Les nouveaux chiens de garde (Halimi Serge) .epub",
+      "author": "Halimi, Serge",
+      "categories": [
+        "Sociologie et rapports sociaux"
+      ],
+      "primaryCategory": "Sociologie et rapports sociaux",
+      "level": "Accessible",
+      "description": "Critique du rôle des médias dominants dans la production de l’information."
+    },
+    {
+      "id": 40,
+      "title": "Les nouveaux visages du fascisme",
+      "file": "livres/40-les-nouveaux-visages-du-fascisme.epub",
+      "format": "EPUB",
+      "originalFile": "Les nouveaux visages du fascisme.epub",
+      "author": "Enzo Traverso",
+      "categories": [
+        "Histoire, fascisme et nazisme",
+        "Politique, démocratie et pouvoir"
+      ],
+      "primaryCategory": "Histoire, fascisme et nazisme",
+      "level": "Intermédiaire",
+      "description": "Analyse des formes contemporaines du fascisme."
+    },
+    {
+      "id": 41,
+      "title": "Les Temps difficiles",
+      "file": "livres/41-les-temps-difficiles.epub",
+      "format": "EPUB",
+      "originalFile": "Les Temps difficiles.epub",
+      "author": "Charles Dickens",
+      "categories": [
+        "Littérature et dystopies"
+      ],
+      "primaryCategory": "Littérature et dystopies",
+      "level": "Intermédiaire",
+      "description": "Roman social décrivant les effets de la pauvreté et des inégalités."
+    },
+    {
+      "id": 42,
+      "title": "Le talon de fer",
+      "file": "livres/42-le-talon-de-fer.epub",
+      "format": "EPUB",
+      "originalFile": "Le talon de fer.epub",
+      "author": "London, Jack",
+      "categories": [
+        "Littérature et dystopies"
+      ],
+      "primaryCategory": "Littérature et dystopies",
+      "level": "Accessible",
+      "description": "Roman d’anticipation sur la lutte des classes et la domination industrielle."
+    },
+    {
+      "id": 43,
+      "title": "Le Triomphe de l'injustice",
+      "file": "livres/43-le-triomphe-de-l-injustice.epub",
+      "format": "EPUB",
+      "originalFile": "Le Triomphe de l'injustice.epub",
+      "author": "Emmanuel Saez",
+      "categories": [
+        "Économie et capitalisme"
+      ],
+      "primaryCategory": "Économie et capitalisme",
+      "level": "Intermédiaire",
+      "description": "Analyse des inégalités fiscales et de leurs conséquences politiques et économiques."
+    },
+    {
+      "id": 44,
+      "title": "Libres d’obéir",
+      "file": "livres/44-libres-d-obeir.epub",
+      "format": "EPUB",
+      "originalFile": "Libres d’obéir (Johann Chapoutot) .epub",
+      "author": "Johann Chapoutot",
+      "categories": [
+        "Travail, organisation et pouvoir"
+      ],
+      "primaryCategory": "Travail, organisation et pouvoir",
+      "level": "Accessible",
+      "description": "Étude des techniques de management et de l’obéissance dans l’organisation du travail."
+    },
+    {
+      "id": 45,
+      "title": "LTI, la langue du IIIe Reich",
+      "file": "livres/45-lti-la-langue-du-iiie-reich.epub",
+      "format": "EPUB",
+      "originalFile": "LTI, la langue du IIIe Reich.epub",
+      "author": "Klemperer, Victor",
+      "categories": [
+        "Histoire, fascisme et nazisme"
+      ],
+      "primaryCategory": "Histoire, fascisme et nazisme",
+      "level": "Intermédiaire",
+      "description": "Analyse du langage du régime nazi et de ses effets sur la pensée."
+    },
+    {
+      "id": 46,
+      "title": "Marche ou crève",
+      "file": "livres/46-marche-ou-creve.epub",
+      "format": "EPUB",
+      "originalFile": "Marche ou crève.epub",
+      "author": "Stephen King",
+      "categories": [
+        "Littérature et dystopies"
+      ],
+      "primaryCategory": "Littérature et dystopies",
+      "level": "Accessible",
+      "description": "Roman de Stephen King autour d’une marche à l’issue mortelle."
+    },
+    {
+      "id": 47,
+      "title": "Petit cours d'autodéfense intellectuelle",
+      "file": "livres/47-petit-cours-d-autodefense-intellectuelle.epub",
+      "format": "EPUB",
+      "originalFile": "Petit cours d'autodéfense intellectuelle.epub",
+      "author": "Normand Baillargeon",
+      "categories": [
+        "Philosophie et épistémologie",
+        "Éducation et apprentissage"
+      ],
+      "primaryCategory": "Philosophie et épistémologie",
+      "level": "Très accessible",
+      "description": "Outil de réflexion critique pour repérer les raisonnements fallacieux et mieux argumenter."
+    },
+    {
+      "id": 48,
+      "title": "Petite histoire de l’expérimentation démocratique : Tirage au sort et politique d’Athènes à nos jours",
+      "file": "livres/48-petite-histoire-de-l-experimentation-democratique-tirage-au-sort-et-politique-d-athenes-a-nos-jours.epub",
+      "format": "EPUB",
+      "originalFile": "Petite histoire de l’expérimentation démocratique _ Tirage au sort et politique d’Athènes à nos jours.epub",
+      "author": "Yves Sintomer",
+      "categories": [
+        "Politique, démocratie et pouvoir",
+        "Résistance et désobéissance civile"
+      ],
+      "primaryCategory": "Politique, démocratie et pouvoir",
+      "level": "Intermédiaire",
+      "description": "Histoire des pratiques de tirage au sort et des expériences démocratiques."
+    },
+    {
+      "id": 49,
+      "title": "Peuple, pouvoir et profits",
+      "file": "livres/49-peuple-pouvoir-et-profits.epub",
+      "format": "EPUB",
+      "originalFile": "Peuple, pouvoir et profits (Joseph E. Stiglitz) .epub",
+      "author": "Joseph E. Stiglitz",
+      "categories": [
+        "Économie et capitalisme"
+      ],
+      "primaryCategory": "Économie et capitalisme",
+      "level": "Accessible",
+      "description": "Réflexion sur le pouvoir économique, les inégalités et les institutions démocratiques."
+    },
+    {
+      "id": 50,
+      "title": "Quand est-ce qu'on biaise ?",
+      "file": "livres/50-quand-est-ce-qu-on-biaise.epub",
+      "format": "EPUB",
+      "originalFile": "Quand est-ce qu'on biaise _.epub",
+      "author": "Durand, Thomas C.",
+      "categories": [
+        "Philosophie et épistémologie"
+      ],
+      "primaryCategory": "Philosophie et épistémologie",
+      "level": "Accessible",
+      "description": "Ouvrage de vulgarisation sur les biais cognitifs et les erreurs de raisonnement."
+    },
+    {
+      "id": 51,
+      "title": "Qu'est-ce que le fascisme ? Histoire et interprétation",
+      "file": "livres/51-qu-est-ce-que-le-fascisme-histoire-et-interpretation.pdf",
+      "format": "PDF",
+      "originalFile": "Qu'est-ce que le fascisme __ Histoire et interprétation.pdf",
+      "author": "",
+      "categories": [
+        "Histoire, fascisme et nazisme"
+      ],
+      "primaryCategory": "Histoire, fascisme et nazisme",
+      "level": "Intermédiaire",
+      "description": "Présentation historique et théorique des définitions et interprétations du fascisme."
+    },
+    {
+      "id": 52,
+      "title": "Reconnaître le fascisme",
+      "file": "livres/52-reconnaitre-le-fascisme.pdf",
+      "format": "PDF",
+      "originalFile": "Reconnaître le fascisme.pdf",
+      "author": "",
+      "categories": [
+        "Histoire, fascisme et nazisme"
+      ],
+      "primaryCategory": "Histoire, fascisme et nazisme",
+      "level": "Accessible",
+      "description": "Guide synthétique pour identifier les caractéristiques du fascisme."
+    },
+    {
+      "id": 53,
+      "title": "Sociologie de la délinquance",
+      "file": "livres/53-sociologie-de-la-delinquance.epub",
+      "format": "EPUB",
+      "originalFile": "Sociologie de la délinquance.epub",
+      "author": "Laurent Mucchielli",
+      "categories": [
+        "Sociologie et rapports sociaux"
+      ],
+      "primaryCategory": "Sociologie et rapports sociaux",
+      "level": "Intermédiaire",
+      "description": "Introduction sociologique aux phénomènes de délinquance."
+    },
+    {
+      "id": 54,
+      "title": "Soleil vert",
+      "file": "livres/54-soleil-vert.epub",
+      "format": "EPUB",
+      "originalFile": "Soleil vert.epub",
+      "author": "Harry Harrison",
+      "categories": [
+        "Littérature et dystopies"
+      ],
+      "primaryCategory": "Littérature et dystopies",
+      "level": "Accessible",
+      "description": "Dystopie écologique autour de l’épuisement des ressources et de l’organisation sociale."
+    },
+    {
+      "id": 55,
+      "title": "Un bonheur insoutenable",
+      "file": "livres/55-un-bonheur-insoutenable.epub",
+      "format": "EPUB",
+      "originalFile": "Un bonheur insoutenable.epub",
+      "author": "Ira Levin",
+      "categories": [
+        "Littérature et dystopies"
+      ],
+      "primaryCategory": "Littérature et dystopies",
+      "level": "Accessible",
+      "description": "Dystopie sur une société qui impose le bonheur et neutralise la liberté individuelle."
+    },
+    {
+      "id": 56,
+      "title": "Une brève histoire de l'égalité",
+      "file": "livres/56-une-breve-histoire-de-l-egalite.epub",
+      "format": "EPUB",
+      "originalFile": "Une brève histoire de légalité (Thomas Piketty) .epub",
+      "author": "Thomas Piketty",
+      "categories": [
+        "Économie et capitalisme"
+      ],
+      "primaryCategory": "Économie et capitalisme",
+      "level": "Accessible",
+      "description": "Synthèse historique sur la longue évolution des inégalités et leur réduction."
+    },
+    {
+      "id": 57,
+      "title": "Espèce de facho ! Études sur la personnalité autoritaire",
+      "file": "livres/57-espece-de-facho-etude-personnalite-autoritaire-hackso.pdf",
+      "format": "PDF",
+      "originalFile": "espece-de-facho-etude-personnalite-autoritaire-hackso.pdf",
+      "author": "Viciss Hackso",
+      "categories": [
+        "Psychologie sociale",
+        "Sociologie",
+        "Science politique"
+      ],
+      "primaryCategory": "Psychologie sociale",
+      "level": "Intermédiaire",
+      "description": "Étude de la personnalité autoritaire à travers les recherches d'Adorno et de ses collaborateurs : potentiel fasciste, ethnocentrisme, antisémitisme, soumission à l'autorité, agressivité autoritaire et critiques des méthodes de mesure."
+    },
+    {
+      "id": 58,
+      "title": "En toute puissance : Manuel d'autodétermination radicale",
+      "file": "livres/58-ETP_v2.0-2.epub",
+      "format": "PDF",
+      "originalFile": "ETP.ebook2_-2.pdf",
+      "author": "Viciss Hackso",
+      "categories": [
+        "Psychologie sociale",
+        "Psychologie",
+        "Sociologie"
+      ],
+      "primaryCategory": "Psychologie sociale",
+      "level": "Intermédiaire",
+      "description": "Ouvrage consacré à l'autodétermination et aux mécanismes psychologiques et sociaux qui influencent nos comportements. Explore notamment la théorie de l'autodétermination, la motivation, la domination sociale, l'autoritarisme, la compassion et les moyens de transformer les environnements sociaux."
+    },
+    {
+      "id": 59,
+      "title": "La politique sexuelle de la viande : Une théorie critique féministe végétarienne",
+      "file": "livres/59-la-politique-sexuelle-de-la-viande-une-theorie-critique-feministe-vegetarienne.pdf",
+      "format": "PDF",
+      "originalFile": "59-La politique sexuelle de la viande Une théorie critique féministe végétarienne (Carol J. Adams).pdf",
+      "author": "Carol J. Adams",
+      "categories": [
+        "Sociologie et rapports sociaux"
+      ],
+      "primaryCategory": "Sociologie et rapports sociaux",
+      "level": "Intermédiaire",
+      "description": "Essai fondateur de la théorie critique féministe végétarienne. Carol J. Adams analyse les liens entre patriarcat, domination masculine, exploitation animale et consommation de viande. Elle développe notamment le concept de « référent absent », qui désigne le processus culturel par lequel l'animal vivant disparaît derrière le produit alimentaire. L'ouvrage étudie les mécanismes d'objectification et de fragmentation des corps, ainsi que les représentations culturelles associant virilité, pouvoir et consommation de viande. Il met en évidence les convergences entre domination des femmes et exploitation des animaux."
+    },
+    {
+      "id": 60,
+      "title": "Les cinq sexes",
+      "file": "livres/60-les-cinq-sexes.epub",
+      "format": "EPUB",
+      "originalFile": "60-Les cinq sexes (Anne Fausto-Sterling).epub",
+      "author": "Anne Fausto-Sterling",
+      "categories": [
+        "Sociologie et rapports sociaux",
+        "Philosophie et épistémologie"
+      ],
+      "primaryCategory": "Sociologie et rapports sociaux",
+      "level": "Accessible",
+      "description": "Essai de la biologiste Anne Fausto-Sterling qui remet en question la classification traditionnelle de l'humanité en deux sexes strictement distincts. À partir de l'étude des variations intersexes et des caractéristiques biologiques du sexe, l'autrice examine les limites des catégories binaires et le rôle des pratiques médicales, des conventions sociales et des normes culturelles dans la définition des corps. Elle interroge les rapports entre sexe biologique, genre et construction sociale des catégories scientifiques, et montre comment les représentations culturelles influencent la manière dont la science décrit et classe les corps humains."
+    },
+    {
+      "id": 61,
+      "title": "La dette publique : Précis d'économie citoyenne",
+      "file": "livres/61-la-dette-publique-precis-d-economie-citoyenne.pdf",
+      "format": "PDF",
+      "originalFile": "La dette publique (Eric Berr).pdf",
+      "author": "Éric Berr",
+      "categories": [
+        "Économie et capitalisme",
+        "Politique, démocratie et pouvoir"
+      ],
+      "primaryCategory": "Économie et capitalisme",
+      "level": "Accessible",
+      "description": "Ouvrage collectif des Économistes atterrés consacré aux mécanismes de la dette publique et à leur rôle dans l'économie et les rapports de pouvoir. Les auteurs déconstruisent plusieurs idées reçues, notamment l'idée selon laquelle la dette constituerait nécessairement un fardeau pour les générations futures ou prouverait que l'État vit au-dessus de ses moyens. Ils expliquent le fonctionnement du budget de l'État, les modalités de financement de la dette, les limites du ratio dette/PIB et la distinction entre dette publique et déficit. L'ouvrage examine également les rapports entre dette, marchés financiers, inégalités et politiques d'austérité, et présente des alternatives économiques et budgétaires."
+    },
+    {
+      "id": 62,
+      "title": "Le discours « néo-réactionnaire »",
+      "file": "livres/62-le-discours-neo-reactionnaire.epub",
+      "format": "MOBI",
+      "originalFile": "Le discours « néo-réactionnaire » (Pascal Durand  Sarah Sindaco).mobi",
+      "author": "Pascal Durand et Sarah Sindaco (dir.)",
+      "categories": [
+        "Histoire, fascisme et nazisme",
+        "Politique, démocratie et pouvoir",
+        "Sociologie et rapports sociaux"
+      ],
+      "primaryCategory": "Politique, démocratie et pouvoir",
+      "level": "Exigeant",
+      "description": "Ouvrage collectif consacré à l'émergence et aux caractéristiques du discours néo-réactionnaire dans l'espace intellectuel et médiatique français depuis le début des années 2000. Les contributions analysent la diversité des écrivains, philosophes, historiens et personnalités médiatiques associés à cette nébuleuse, ainsi que les convergences idéologiques qui peuvent les rapprocher : critique de Mai 68, rejet de certaines évolutions sociétales, dénonciation du politiquement correct, contestation de l'antiracisme et représentation d'une majorité prétendument opprimée par les normes dominantes. L'ouvrage examine les stratégies discursives, les registres rhétoriques et les constructions idéologiques du conservatisme contemporain, tout en prenant en compte la diversité des positions regroupées sous cette appellation."
+    },
+    {
+      "id": 63,
+      "title": "AI and Consciousness: A Skeptical Overview",
+      "file": "livres/63-ai-and-consciousness-a-skeptical-overview.pdf",
+      "format": "PDF",
+      "originalFile": "63-AI and Consciousness A Skeptical Overview (Eric Schwitzgebel).pdf",
+      "author": "Eric Schwitzgebel",
+      "categories": [
+        "Conscience et neurosciences",
+        "Philosophie et épistémologie"
+      ],
+      "primaryCategory": "Conscience et neurosciences",
+      "level": "Exigeant",
+      "description": "Examen critique de la possibilité d'une conscience artificielle. Eric Schwitzgebel passe en revue les principales théories de la conscience, les arguments concernant le rôle du substrat biologique et les difficultés que pose la détection d'une éventuelle conscience chez les systèmes d'intelligence artificielle."
+    },
+    {
+      "id": 64,
+      "title": "Artificial You: AI and the Future of Your Mind",
+      "file": "livres/64-artificial-you-ai-and-the-future-of-your-mind.epub",
+      "format": "EPUB",
+      "originalFile": "64-Artificial You (Susan Schneider).epub",
+      "author": "Susan Schneider",
+      "categories": [
+        "Conscience et neurosciences",
+        "Philosophie et épistémologie"
+      ],
+      "primaryCategory": "Conscience et neurosciences",
+      "level": "Intermédiaire",
+      "description": "Exploration philosophique des liens entre intelligence artificielle et esprit humain. Susan Schneider examine la possibilité de futures IA conscientes, les limites de nos critères actuels pour reconnaître la conscience et les conséquences de ces questions pour notre conception de l'identité et de l'esprit."
+    },
+    {
+      "id": 65,
+      "title": "L'esprit conscient : À la recherche d'une théorie fondamentale",
+      "file": "livres/65-l-esprit-conscient-a-la-recherche-d-une-theorie-fondamentale.epub",
+      "format": "EPUB",
+      "originalFile": "65-L'esprit conscient_ à la recherche d'une théorie fondamentale.epub",
+      "author": "David J. Chalmers",
+      "categories": [
+        "Conscience et neurosciences",
+        "Philosophie et épistémologie"
+      ],
+      "primaryCategory": "Philosophie et épistémologie",
+      "level": "Exigeant",
+      "description": "Ouvrage majeur de philosophie de l'esprit consacré au problème difficile de la conscience. David Chalmers examine pourquoi les processus physiques et cognitifs s'accompagnent d'une expérience subjective, et défend la nécessité d'une théorie fondamentale de la conscience, en discutant notamment du fonctionnalisme et de la possibilité de réalisations non biologiques."
+    },
+    {
+      "id": 66,
+      "title": "La rébellion zapatiste : Insurrection indienne et résistance planétaire",
+      "file": "livres/66-la-rebellion-zapatiste-insurrection-indienne-et-resistance-planetaire.epub",
+      "format": "EPUB",
+      "originalFile": "66-La rébellion zapatiste (Jérôme Baschet).epub",
+      "author": "Jérôme Baschet",
+      "categories": [
+        "Sociologie et rapports sociaux",
+        "Science politique",
+        "Résistance et désobéissance civile"
+      ],
+      "primaryCategory": "Science politique",
+      "level": "Intermédiaire",
+      "description": "Étude historique et sociopolitique du mouvement zapatiste au Chiapas. Analyse ses origines dans les luttes paysannes et indigènes, sa critique du capitalisme néolibéral et des formes révolutionnaires traditionnelles, ainsi que son projet d'autonomie, d'auto-organisation et de pouvoir politique construit par la base. Explore une expérience concrète d'émancipation fondée sur la démocratie collective, la dignité et la résistance."
+    },
+    {
+      "id": 67,
+      "title": "The Nerd Reich: Silicon Valley Fascism and the War on Democracy",
+      "file": "livres/67-the-nerd-reich-silicon-valley-fascism-and-the-war-on-democracy.epub",
+      "format": "EPUB",
+      "originalFile": "67-The Nerd Reich Silicon Valley Fascism and the War on Democracy (Gil Durán).epub",
+      "author": "Gil Durán",
+      "categories": [
+        "Politique, démocratie et pouvoir",
+        "Histoire, fascisme et nazisme",
+        "Économie et capitalisme"
+      ],
+      "primaryCategory": "Politique, démocratie et pouvoir",
+      "level": "Intermédiaire",
+      "description": "Enquête sur les réseaux d'influence, les idéologies autoritaires et les ambitions politiques des élites de la Silicon Valley. Examine les liens entre milliardaires de la technologie, courants néoréactionnaires, extrême droite et projets de transformation radicale du pouvoir politique. Analyse comment la concentration du capital, les plateformes numériques et les nouvelles technologies peuvent servir des stratégies de remise en cause de la démocratie."
+    },
+    {
+      "id": 68,
+      "title": "Foundations of Human Sociality: Economic Experiments and Ethnographic Evidence from Fifteen Small-Scale Societies",
+      "file": "livres/68-foundations-of-human-sociality.pdf",
+      "format": "PDF",
+      "originalFile": "68-Foundations of Human Sociality.pdf",
+      "author": "Joseph Henrich et al. (dir.)",
+      "categories": [
+        "Sociologie et rapports sociaux"
+      ],
+      "primaryCategory": "Sociologie et rapports sociaux",
+      "level": "Exigeant",
+      "description": "Ouvrage collectif qui confronte les prédictions des modèles économiques de la coopération à des expériences et à des données ethnographiques recueillies dans quinze sociétés de petite échelle. Il étudie notamment la réciprocité, l'équité, les normes sociales et la diversité des comportements coopératifs selon les contextes culturels."
+    },
+    {
+      "id": 69,
+      "title": "A Cooperative Species: Human Reciprocity and Its Evolution",
+      "file": "livres/69-a-cooperative-species-human-reciprocity-and-its-evolution.pdf",
+      "format": "PDF",
+      "originalFile": "69-A Cooperative Species_ Human Reciprocity and Its Evolution  .pdf",
+      "author": "Samuel Bowles et Herbert Gintis",
+      "categories": [
+        "Économie et capitalisme",
+        "Sociologie et rapports sociaux"
+      ],
+      "primaryCategory": "Sociologie et rapports sociaux",
+      "level": "Exigeant",
+      "description": "Analyse interdisciplinaire de l'évolution de la coopération humaine. Samuel Bowles et Herbert Gintis examinent comment la réciprocité, les normes sociales, la punition des comportements opportunistes et la sélection à plusieurs niveaux ont pu favoriser des formes de coopération dépassant les seuls intérêts individuels immédiats."
+    },
+    {
+      "id": 70,
+      "title": "Pourquoi nous coopérons",
+      "file": "livres/70-pourquoi-nous-cooperons.epub",
+      "format": "EPUB",
+      "originalFile": "70-Pourquoi nous coopérons.epub",
+      "author": "Frans de Waal",
+      "categories": [
+        "Sociologie et rapports sociaux"
+      ],
+      "primaryCategory": "Sociologie et rapports sociaux",
+      "level": "Très accessible",
+      "description": "À partir de l'observation des primates et d'autres travaux sur le comportement animal, Frans de Waal explore les origines évolutives de l'empathie, de l'entraide, de la réciprocité et de la coopération. Il remet en question l'idée selon laquelle l'intérêt personnel et la compétition suffiraient à expliquer les comportements sociaux."
+    },
+    {
+      "id": 71,
+      "title": "The Age of Empathy: Nature's Lessons for a Kinder Society",
+      "file": "livres/71-the-age-of-empathy-natures-lessons-for-a-kinder-society.epub",
+      "format": "EPUB",
+      "originalFile": "71-The Age of Empathy Natures Lessons for a Kinder Society (de Waal, Frans).epub",
+      "author": "Frans de Waal",
+      "categories": [
+        "Sociologie et rapports sociaux"
+      ],
+      "primaryCategory": "Sociologie et rapports sociaux",
+      "level": "Accessible",
+      "description": "Frans de Waal mobilise l'éthologie, l'évolution et l'observation des primates pour examiner l'empathie, la solidarité et les comportements prosociaux. Il conteste l'opposition simpliste entre une nature humaine nécessairement égoïste et une société qui devrait seule imposer la coopération."
+    },
+    {
+      "id": 72,
+      "title": "Les origines du totalitarisme ; Eichmann à Jérusalem",
+      "file": "livres/72-les-origines-du-totalitarisme-eichmann-a-jerusalem.epub",
+      "format": "EPUB",
+      "originalFile": "72-Les origines du totalitarisme, Eichmann à Jérusalem (Hannah Arendt).epub",
+      "author": "Hannah Arendt",
+      "categories": [
+        "Histoire, fascisme et nazisme",
+        "Politique, démocratie et pouvoir"
+      ],
+      "primaryCategory": "Histoire, fascisme et nazisme",
+      "level": "Exigeant",
+      "description": "Réunit deux ouvrages majeurs de Hannah Arendt. Les Origines du totalitarisme étudie les conditions historiques et idéologiques ayant rendu possibles les régimes totalitaires, notamment l'antisémitisme, l'impérialisme et les mouvements totalitaires. Eichmann à Jérusalem examine le procès d'Adolf Eichmann, la responsabilité individuelle et la notion de « banalité du mal »."
+    },
+    {
+      "id": 73,
+      "title": "L'imaginaire national : Réflexions sur l'origine et l'essor du nationalisme",
+      "file": "livres/73-l-imaginaire-national-reflexions-sur-l-origine-et-l-essor-du-nationalisme.pdf",
+      "format": "PDF",
+      "originalFile": "73-Limaginaire national Réflexions sur lorigine et lessor du nationalisme (Benedict Richard OGorman Anderson etc.).pdf",
+      "author": "Benedict Anderson",
+      "categories": [
+        "Histoire, fascisme et nazisme",
+        "Politique, démocratie et pouvoir"
+      ],
+      "primaryCategory": "Politique, démocratie et pouvoir",
+      "level": "Exigeant",
+      "description": "Étude historique et théorique de la formation des nations et du nationalisme. Benedict Anderson développe le concept de « communauté imaginée » : la nation est une construction collective rendue possible par des conditions historiques, culturelles et matérielles, notamment la diffusion de l'imprimé et des langues vernaculaires."
+    },
+    {
+      "id": 74,
+      "title": "The Invention of Tradition",
+      "file": "livres/74-the-invention-of-tradition.epub",
+      "format": "EPUB",
+      "originalFile": "74-The Invention of Tradition (Canto Classics) (E. J. Hobsbawm).epub",
+      "author": "Eric Hobsbawm et Terence Ranger (dir.)",
+      "categories": [
+        "Histoire, fascisme et nazisme"
+      ],
+      "primaryCategory": "Histoire, fascisme et nazisme",
+      "level": "Exigeant",
+      "description": "Ouvrage collectif d'histoire qui étudie la manière dont des traditions présentées comme anciennes et immémoriales sont parfois construites, codifiées ou réinventées à l'époque moderne. Les contributions analysent le rôle de ces traditions dans la légitimation des institutions, la fabrication des identités collectives et la consolidation des pouvoirs."
+    },
+    {
+      "id": 75,
+      "title": "Théorie des jeux pour l'économie et la politique",
+      "file": "livres/75-theorie-des-jeux-pour-l-economie-et-la-politique.epub",
+      "format": "EPUB",
+      "originalFile": "75-Théorie-des-jeux-pour-l_économie-et-la-politique.epub",
+      "author": "Hervé Moulin",
+      "categories": [
+        "Économie et capitalisme",
+        "Politique, démocratie et pouvoir"
+      ],
+      "primaryCategory": "Politique, démocratie et pouvoir",
+      "level": "Exigeant",
+      "description": "Présentation des concepts fondamentaux de la théorie des jeux et de leurs applications à l'économie et à la politique. Hervé Moulin étudie notamment les stratégies, les situations de conflit et de coopération, les équilibres de Nash et les méthodes de partage, avec une approche conçue pour rester accessible aux non-spécialistes malgré la formalisation mathématique."
+    },
+    {
+  "id": 76,
+  "title": "Free Innovation",
+  "file": "76-Free Innovation.pdf",
+  "format": "PDF",
+  "originalFile": "Free Innovation.pdf",
+  "author": "Eric von Hippel",
+  "categories": [
+    "Économie et capitalisme",
+    "Sociologie et rapports sociaux"
+  ],
+  "primaryCategory": "Économie et capitalisme",
+  "level": "Intermédiaire",
+  "description": "Ouvrage de référence en économie de l’innovation consacré aux innovations libres, développées par des individus et des communautés en dehors des mécanismes traditionnels du marché. Eric von Hippel montre que des millions de personnes conçoivent et améliorent bénévolement des produits, des logiciels et des procédés, puis partagent gratuitement leurs innovations. Analyse les motivations non financières des innovateurs, les mécanismes de diffusion des connaissances et la manière dont les entreprises peuvent exploiter commercialement ces créations. Remet en question l'idée selon laquelle l'innovation dépend nécessairement de l'investissement privé, de la propriété intellectuelle et de la recherche du profit."
+}
+  ]
+}
