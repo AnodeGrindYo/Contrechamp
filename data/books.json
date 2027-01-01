@@ -23,7 +23,10 @@
         17,
         63,
         64,
-        65
+        65,
+        83,
+        86,
+        88
       ]
     },
     {
@@ -42,7 +45,12 @@
         67,
         69,
         75,
-        76
+        76,
+        77,
+        84,
+        85,
+        87,
+        89
       ]
     },
     {
@@ -58,7 +66,14 @@
         68,
         69,
         70,
-        71
+        71,
+        78,
+        80,
+        81,
+        82,
+        87,
+        88,
+        89
       ]
     },
     {
@@ -79,7 +94,8 @@
         67,
         72,
         73,
-        74
+        74,
+        89
       ]
     },
     {
@@ -95,7 +111,15 @@
         67,
         72,
         73,
-        75
+        75,
+        78,
+        80,
+        83,
+        84,
+        85,
+        87,
+        88,
+        89
       ]
     },
     {
@@ -112,7 +136,10 @@
       "name": "Éducation et apprentissage",
       "bookIds": [
         9,
-        47
+        47,
+        80,
+        81,
+        82
       ]
     },
     {
@@ -128,7 +155,8 @@
         42,
         46,
         54,
-        55
+        55,
+        79
       ]
     },
     {
@@ -623,7 +651,7 @@
       ],
       "primaryCategory": "Économie et capitalisme",
       "level": "Exigeant",
-      "description": "Thomas Piketty étudie l’évolution historique des revenus et des patrimoines sur plusieurs siècles et dans plusieurs pays. Il montre comment les dynamiques d’accumulation et de transmission du capital peuvent renforcer les inégalités, et discute les institutions, la fiscalité et les politiques susceptibles de les contenir. L’ouvrage s’appuie sur un vaste travail de collecte et de comparaison de données historiques, tout en proposant une interprétation théorique et des orientations normatives discutées dans la littérature économique.",
+      "description": "Thomas Piketty étudie l’évolution historique des revenus et des patrimoines sur plusieurs siècles et dans plusieurs pays. Il montre comment les dynamiques d’accumulation et de transmission du capital peuvent renforcer les inégalités, et discute les institutions, la fiscalité et les politiques susceptibles de les contenir. L’ouvrage s’appuie sur un vaste travail de collecte et de comparaison de données historiques, et propose une interprétation théorique ainsi que des orientations institutionnelles et fiscales pour réduire les inégalités.",
       "authorProfileIds": [
         "thomas-piketty"
       ],
@@ -734,7 +762,7 @@
       ],
       "primaryCategory": "Littérature et dystopies",
       "level": "Intermédiaire",
-      "description": "Roman historique de Steve Sem-Sandberg consacré au ghetto de Łódź, en Pologne occupée, entre 1940 et 1944. À partir d’archives et de documents du ghetto, le récit explore la vie quotidienne sous domination nazie et la figure controversée de Mordechai Chaim Rumkowski, président du Conseil juif. Le livre s’inscrit dans la littérature historique et la littérature de mémoire.",
+      "description": "Roman historique de Steve Sem-Sandberg consacré au ghetto de Łódź, en Pologne occupée, entre 1940 et 1944. À partir d’archives et de documents du ghetto, le récit explore la vie quotidienne sous domination nazie et la figure complexe de Mordechai Chaim Rumkowski, président du Conseil juif. Le livre s’inscrit dans la littérature historique et la littérature de mémoire.",
       "authorProfileIds": [
         "steve-sem-sandberg"
       ],
@@ -1273,7 +1301,7 @@
       ],
       "primaryCategory": "Conscience et neurosciences",
       "level": "Exigeant",
-      "description": "Synthèse critique de la littérature philosophique et scientifique sur la possibilité d’une conscience artificielle. Eric Schwitzgebel confronte les principales théories de la conscience aux architectures contemporaines d’IA, examine les critères possibles d’attribution d’une expérience subjective et discute les arguments liés au comportement, au fonctionnalisme, au substrat biologique et aux limites de nos connaissances. Sa conclusion est délibérément prudente : les données et théories actuelles ne permettent pas de trancher avec assurance.",
+      "description": "Synthèse de référence publiée par Cambridge University Press dans la collection Elements in Philosophy and AI. Eric Schwitzgebel confronte les grandes théories de la conscience aux architectures contemporaines d’intelligence artificielle et examine les critères permettant d’attribuer une expérience subjective à un système artificiel : comportement, fonctionnalisme, substrat biologique et continuité entre cognition et expérience. L’ouvrage cartographie avec précision les arguments philosophiques et scientifiques au cœur du débat sur la conscience artificielle.",
       "authorProfileIds": [
         "eric-schwitzgebel"
       ],
@@ -1449,7 +1477,7 @@
       ],
       "primaryCategory": "Histoire, fascisme et nazisme",
       "level": "Exigeant",
-      "description": "Ce volume réunit deux ouvrages distincts de Hannah Arendt. Les Origines du totalitarisme (1951) retrace la formation historique de certains éléments qui ont rendu possibles les régimes totalitaires, en étudiant successivement l’antisémitisme, l’impérialisme et les mouvements totalitaires, notamment le nazisme et le stalinisme. Eichmann à Jérusalem (1963), issu d’abord de reportages sur le procès d’Adolf Eichmann pour The New Yorker, propose une analyse controversée de la responsabilité individuelle, de l’obéissance bureaucratique et de la « banalité du mal ». Le rapprochement des deux textes permet de mettre en regard l’analyse des systèmes de domination et celle des actes et responsabilités individuels, tout en tenant compte de leurs genres et contextes de publication différents.",
+      "description": "Ce volume réunit deux ouvrages distincts de Hannah Arendt. Les Origines du totalitarisme (1951) retrace la formation historique de certains éléments qui ont rendu possibles les régimes totalitaires, en étudiant successivement l’antisémitisme, l’impérialisme et les mouvements totalitaires, notamment le nazisme et le stalinisme. Eichmann à Jérusalem (1963), issu d’abord de reportages sur le procès d’Adolf Eichmann pour The New Yorker, propose une analyse devenue célèbre de la responsabilité individuelle, de l’obéissance bureaucratique et de la « banalité du mal ». Le rapprochement des deux textes permet de mettre en regard l’analyse des systèmes de domination et celle des actes et responsabilités individuels, tout en tenant compte de leurs genres et contextes de publication différents.",
       "authorProfileIds": [
         "hannah-arendt"
       ],
@@ -1529,6 +1557,260 @@
         "eric-von-hippel"
       ],
       "recognitionId": "rec-76"
+    },
+    {
+      "id": 77,
+      "title": "End This Depression Now!",
+      "file": "livres/77-end-this-depression-now.epub",
+      "format": "EPUB",
+      "originalFile": "End This Depression Now (Paul Krugman).epub",
+      "author": "Paul Krugman",
+      "categories": [
+        "Économie et capitalisme"
+      ],
+      "primaryCategory": "Économie et capitalisme",
+      "level": "Accessible",
+      "description": "Dans cet ouvrage consacré à la crise économique ouverte en 2007-2008, Paul Krugman explique les mécanismes qui ont conduit à la Grande Récession et les raisons de la persistance du chômage et de la faiblesse de l’activité. Il défend une réponse macroéconomique fondée sur le soutien de la demande, l’investissement public et une politique de relance, et montre comment les choix budgétaires déterminent le rythme de la reprise. Un plaidoyer clair et documenté pour remettre l’emploi et l’activité économique au cœur des décisions publiques.",
+      "authorProfileIds": [
+        "paul-krugman"
+      ],
+      "recognitionId": "rec-77"
+    },
+    {
+      "id": 78,
+      "title": "Fabriquer un consentement",
+      "file": "livres/78-fabriquer-un-consentement.epub",
+      "format": "EPUB",
+      "originalFile": "Fabriquer un consentement (Noam Chomsky  Edward Herman).epub",
+      "author": "Edward S. Herman et Noam Chomsky",
+      "categories": [
+        "Politique, démocratie et pouvoir",
+        "Sociologie et rapports sociaux"
+      ],
+      "primaryCategory": "Politique, démocratie et pouvoir",
+      "level": "Exigeant",
+      "description": "Dans cette enquête majeure d’économie politique des médias, Edward S. Herman et Noam Chomsky élaborent le modèle de propagande pour analyser la manière dont la propriété des médias, la publicité, les sources institutionnelles, les pressions organisées et les mécanismes de discipline éditoriale structurent l’information. À partir d’études de cas portant notamment sur les conflits internationaux, les élections et la couverture des victimes, ils montrent comment les contraintes économiques et politiques influencent la sélection des sujets, leur cadrage et la visibilité des voix dissidentes. Un ouvrage fondamental pour comprendre les rapports entre médias, pouvoir et fabrication du consentement.",
+      "authorProfileIds": [
+        "edward-herman",
+        "noam-chomsky"
+      ],
+      "recognitionId": "rec-78"
+    },
+    {
+      "id": 79,
+      "title": "Hunger Games – Intégrale",
+      "file": "livres/79-hunger-games-integrale.epub",
+      "format": "EPUB",
+      "originalFile": "Hunger Games - Intégrale (Suzanne Collins).epub",
+      "author": "Suzanne Collins",
+      "categories": [
+        "Littérature et dystopies"
+      ],
+      "primaryCategory": "Littérature et dystopies",
+      "level": "Accessible",
+      "description": "La saga Hunger Games imagine Panem, une société autoritaire organisée autour de la domination du Capitole sur les districts, de la surveillance et d’un spectacle télévisé fondé sur la violence. À travers Katniss Everdeen, Suzanne Collins explore la résistance, la propagande, la manipulation médiatique, les inégalités territoriales, la solidarité et la construction d’un mouvement de révolte. La trilogie suit la transformation d’une lutte pour survivre en confrontation politique avec un régime qui met en scène sa propre puissance.",
+      "authorProfileIds": [
+        "suzanne-collins"
+      ],
+      "recognitionId": "rec-79"
+    },
+    {
+      "id": 80,
+      "title": "La Noblesse d’État : Grandes écoles et esprit de corps",
+      "file": "livres/80-la-noblesse-detat-grandes-ecoles-et-esprit-de-corps.epub",
+      "format": "EPUB",
+      "originalFile": "La Noblesse dÉtat (Bourdieu Pierre).epub",
+      "author": "Pierre Bourdieu",
+      "categories": [
+        "Sociologie et rapports sociaux",
+        "Éducation et apprentissage",
+        "Politique, démocratie et pouvoir"
+      ],
+      "primaryCategory": "Sociologie et rapports sociaux",
+      "level": "Exigeant",
+      "description": "Pierre Bourdieu mène une vaste enquête sociologique sur les grandes écoles et la formation des élites dirigeantes. En mobilisant statistiques, enquêtes et histoire sociale, il étudie les mécanismes de sélection scolaire, la consécration des titres, la constitution des réseaux et l’esprit de corps qui transforme des privilèges sociaux en autorité reconnue. L’ouvrage montre comment les institutions scolaires contribuent à produire et légitimer une noblesse d’État, et propose une analyse approfondie des liens entre culture, pouvoir et reproduction sociale.",
+      "authorProfileIds": [
+        "pierre-bourdieu"
+      ],
+      "recognitionId": "rec-80"
+    },
+    {
+      "id": 81,
+      "title": "La Reproduction : Éléments d’une théorie du système d’enseignement",
+      "file": "livres/81-la-reproduction-elements-dune-theorie-du-systeme-denseignement.epub",
+      "format": "EPUB",
+      "originalFile": "La Reproduction.epub",
+      "author": "Pierre Bourdieu et Jean-Claude Passeron",
+      "categories": [
+        "Sociologie et rapports sociaux",
+        "Éducation et apprentissage"
+      ],
+      "primaryCategory": "Éducation et apprentissage",
+      "level": "Exigeant",
+      "description": "Pierre Bourdieu et Jean-Claude Passeron développent une théorie sociologique du système d’enseignement à partir de recherches empiriques sur la relation pédagogique, la langue scolaire, la culture universitaire, les examens et les diplômes. Ils analysent la manière dont l’école transmet des savoirs tout en consacrant des dispositions culturelles socialement acquises, et comment l’autorité scolaire contribue à transformer des écarts sociaux en différences de réussite reconnues comme légitimes. L’ouvrage expose les mécanismes de la violence symbolique et de la reproduction des inégalités par l’institution scolaire.",
+      "authorProfileIds": [
+        "pierre-bourdieu",
+        "jean-claude-passeron"
+      ],
+      "recognitionId": "rec-81"
+    },
+    {
+      "id": 82,
+      "title": "Les Héritiers : Les étudiants et la culture",
+      "file": "livres/82-les-heritiers-les-etudiants-et-la-culture.epub",
+      "format": "EPUB",
+      "originalFile": "Les Héritiers.epub",
+      "author": "Pierre Bourdieu et Jean-Claude Passeron",
+      "categories": [
+        "Sociologie et rapports sociaux",
+        "Éducation et apprentissage"
+      ],
+      "primaryCategory": "Éducation et apprentissage",
+      "level": "Intermédiaire",
+      "description": "Publié en 1964, Les Héritiers étudie les rapports entre origine sociale, culture et réussite dans l’enseignement supérieur. À partir d’enquêtes sur les étudiants et leurs pratiques culturelles, Pierre Bourdieu et Jean-Claude Passeron montrent comment les institutions universitaires valorisent des codes, des manières de parler et des dispositions inégalement distribués selon les milieux sociaux. Le livre éclaire la façon dont les privilèges culturels peuvent être transformés en mérite scolaire et interroge la fonction démocratique de l’université.",
+      "authorProfileIds": [
+        "pierre-bourdieu",
+        "jean-claude-passeron"
+      ],
+      "recognitionId": "rec-82"
+    },
+    {
+      "id": 83,
+      "title": "Les idéologies politiques : Le clivage gauche-droite",
+      "file": "livres/83-les-ideologies-politiques-le-clivage-gauche-droite.epub",
+      "format": "EPUB",
+      "originalFile": "Les idéologies politiques  Le clivage gauche-droite (Danic Parenteau, Ian Parenteau).epub",
+      "author": "Danic Parenteau et Ian Parenteau",
+      "categories": [
+        "Politique, démocratie et pouvoir",
+        "Philosophie et épistémologie"
+      ],
+      "primaryCategory": "Politique, démocratie et pouvoir",
+      "level": "Accessible",
+      "description": "Danic Parenteau et Ian Parenteau proposent une présentation comparative des grandes familles d’idéologies politiques et des idées qui structurent les débats publics. L’ouvrage parcourt notamment le libéralisme, le conservatisme, le socialisme, le communisme, l’anarchisme, le libertarianisme, le fascisme, le nationalisme, l’écologisme et le féminisme, puis situe ces courants sur l’axe gauche-droite. Cette deuxième édition intègre également le populisme et les débats contemporains autour de l’éveillisme. Un outil clair pour identifier les doctrines, comprendre leurs principes et comparer leurs visions de la société.",
+      "authorProfileIds": [
+        "danic-parenteau",
+        "ian-parenteau"
+      ],
+      "recognitionId": "rec-83"
+    },
+    {
+      "id": 84,
+      "title": "Lutter contre les zombies",
+      "file": "livres/84-lutter-contre-les-zombies.epub",
+      "format": "EPUB",
+      "originalFile": "Lutter contre les zombies (Paul Krugman [Krugman, Paul]).epub",
+      "author": "Paul Krugman",
+      "categories": [
+        "Économie et capitalisme",
+        "Politique, démocratie et pouvoir"
+      ],
+      "primaryCategory": "Économie et capitalisme",
+      "level": "Accessible",
+      "description": "Paul Krugman rassemble des analyses consacrées aux idées économiques qu’il qualifie de « zombies » : des affirmations persistantes que les données et les recherches économiques permettent de mettre à l’épreuve, mais qui continuent d’orienter les choix politiques. Il examine notamment l’austérité, la fiscalité des hauts revenus, la protection sociale, l’assurance santé, le changement climatique, les inégalités et les politiques du Parti républicain américain. L’ouvrage donne des clés pour relier les débats économiques aux intérêts politiques et aux conséquences concrètes des décisions publiques.",
+      "authorProfileIds": [
+        "paul-krugman"
+      ],
+      "recognitionId": "rec-84"
+    },
+    {
+      "id": 85,
+      "title": "Sortez-nous de cette crise… maintenant !",
+      "file": "livres/85-sortez-nous-de-cette-crise-maintenant.epub",
+      "format": "EPUB",
+      "originalFile": "Sortez-nous de cette crise… maintenant  (Paul Krugman [Krugman, Paul]).epub",
+      "author": "Paul Krugman",
+      "categories": [
+        "Économie et capitalisme",
+        "Politique, démocratie et pouvoir"
+      ],
+      "primaryCategory": "Économie et capitalisme",
+      "level": "Accessible",
+      "description": "Paul Krugman revient sur la crise financière de 2008 et la dépression qui a suivi, en retraçant les mécanismes de la crise, le rôle de la dérégulation financière et les réponses apportées par les gouvernements. Il défend une stratégie de sortie de crise fondée sur la relance de l’activité, la lutte contre le chômage, la réduction des inégalités, la taxation des hauts revenus et l’abandon des politiques d’austérité. L’ouvrage relie l’analyse macroéconomique aux décisions politiques qui déterminent les conditions de vie et les perspectives économiques des populations.",
+      "authorProfileIds": [
+        "paul-krugman"
+      ],
+      "recognitionId": "rec-85"
+    },
+    {
+      "id": 86,
+      "title": "The Gospel of the Flying Spaghetti Monster",
+      "file": "livres/86-the-gospel-of-the-flying-spaghetti-monster.epub",
+      "format": "EPUB",
+      "originalFile": "The Gospel of the Flying Spaghetti Monster.epub",
+      "author": "Bobby Henderson",
+      "categories": [
+        "Philosophie et épistémologie"
+      ],
+      "primaryCategory": "Philosophie et épistémologie",
+      "level": "Très accessible",
+      "description": "Bobby Henderson développe avec humour le pastafarisme, religion parodique du Monstre en spaghetti volant, imaginée dans le contexte des débats sur l’enseignement du dessein intelligent. En reprenant les codes des textes religieux, il pousse jusqu’à l’absurde les arguments qui prétendent placer une explication surnaturelle au même niveau qu’une théorie scientifique. Le livre défend par la satire la place de l’évolution et de la méthode scientifique dans l’enseignement, et interroge avec esprit les rapports entre croyance, preuve et savoir.",
+      "authorProfileIds": [
+        "bobby-henderson"
+      ],
+      "recognitionId": "rec-86"
+    },
+    {
+      "id": 87,
+      "title": "The Price of Inequality: How Today’s Divided Society Endangers Our Future",
+      "file": "livres/87-the-price-of-inequality-how-todays-divided-society-endangers-our-future.pdf",
+      "format": "PDF",
+      "originalFile": "The Price of Inequality (Joseph E Stiglitz).pdf",
+      "author": "Joseph E. Stiglitz",
+      "categories": [
+        "Économie et capitalisme",
+        "Sociologie et rapports sociaux",
+        "Politique, démocratie et pouvoir"
+      ],
+      "primaryCategory": "Économie et capitalisme",
+      "level": "Intermédiaire",
+      "description": "Joseph E. Stiglitz analyse la montée des inégalités aux États-Unis et ses conséquences économiques, sociales et démocratiques. Il étudie la concentration des richesses, les mécanismes de rente, l’influence des intérêts économiques sur les règles du marché, l’affaiblissement de la mobilité sociale et les effets de ces dynamiques sur les institutions. Il présente également des propositions portant sur la fiscalité, le droit du travail, la régulation et les politiques macroéconomiques. L’ouvrage montre comment les inégalités sont produites par des choix institutionnels et comment des politiques publiques peuvent contribuer à les réduire.",
+      "authorProfileIds": [
+        "joseph-stiglitz"
+      ],
+      "recognitionId": "rec-87"
+    },
+    {
+      "id": 88,
+      "title": "The Tyranny of Merit: What’s Become of the Common Good?",
+      "file": "livres/88-the-tyranny-of-merit-whats-become-of-the-common-good.epub",
+      "format": "EPUB",
+      "originalFile": "The Tyranny of Merit_ What's Become of the Common Good_.epub",
+      "author": "Michael J. Sandel",
+      "categories": [
+        "Philosophie et épistémologie",
+        "Sociologie et rapports sociaux",
+        "Politique, démocratie et pouvoir"
+      ],
+      "primaryCategory": "Politique, démocratie et pouvoir",
+      "level": "Intermédiaire",
+      "description": "Michael J. Sandel interroge la place du mérite dans les sociétés contemporaines et les effets politiques d’une conception de la réussite qui attribue les positions sociales aux seuls talents et efforts individuels. Il analyse la manière dont la méritocratie nourrit l’assurance des gagnants, le sentiment d’humiliation des perdants et la défiance envers les institutions démocratiques. En replaçant la réussite dans ses conditions sociales et dans la part de chance qui accompagne toute trajectoire, il défend une politique du bien commun fondée sur la solidarité, la dignité du travail et la reconnaissance mutuelle.",
+      "authorProfileIds": [
+        "michael-j-sandel"
+      ],
+      "recognitionId": "rec-88"
+    },
+    {
+      "id": 89,
+      "title": "Une histoire du conflit politique : Élections et inégalités sociales en France, 1789-2022",
+      "file": "livres/89-une-histoire-du-conflit-politique-elections-et-inegalites-sociales-en-france-1789-2022.epub",
+      "format": "EPUB",
+      "originalFile": "Une histoire du conflit politique (Julia Cagé, Thomas Piketty).epub",
+      "author": "Julia Cagé et Thomas Piketty",
+      "categories": [
+        "Histoire, fascisme et nazisme",
+        "Sociologie et rapports sociaux",
+        "Politique, démocratie et pouvoir",
+        "Économie et capitalisme"
+      ],
+      "primaryCategory": "Politique, démocratie et pouvoir",
+      "level": "Exigeant",
+      "description": "Julia Cagé et Thomas Piketty proposent une histoire de la vie électorale française de 1789 à 2022 en reliant les comportements de vote aux structures sociales, aux inégalités et aux transformations économiques. Leur enquête s’appuie sur la numérisation et l’analyse de données électorales et socio-économiques à l’échelle des communes françaises. Elle retrace la formation et les recompositions des clivages politiques, étudie les liens entre classes sociales et choix électoraux, et met à disposition un vaste ensemble de cartes, graphiques et données consultables en ligne.",
+      "authorProfileIds": [
+        "julia-cage",
+        "thomas-piketty"
+      ],
+      "recognitionId": "rec-89"
     }
   ],
   "authorityProfiles": [
@@ -1547,8 +1829,8 @@
       "id": "thomas-piketty",
       "name": "Thomas Piketty",
       "field": "économie, histoire économique et inégalités",
-      "documentedStatus": "Directeur d’études à l’EHESS, professeur à la Paris School of Economics et codirecteur du World Inequality Lab. Économiste spécialisé dans l’histoire et la mesure des inégalités de revenus et de patrimoine.",
-      "recognizedContribution": "Ses travaux empiriques et historiques sur la distribution des revenus et des patrimoines, la fiscalité et les régimes inégalitaires ont contribué au débat international sur les inégalités.",
+      "documentedStatus": "Économiste et historien de l’économie, directeur d’études à l’EHESS, professeur à la Paris School of Economics et codirecteur du World Inequality Lab. Auteur du Capital au XXIe siècle et de Capital et idéologie, deux ouvrages qui ont placé l’histoire des inégalités au cœur du débat économique et politique international.",
+      "recognizedContribution": "L’un des économistes les plus influents de sa génération dans l’étude des inégalités. Ses recherches historiques et quantitatives ont renouvelé l’analyse de la concentration des revenus et des patrimoines, des régimes fiscaux et des institutions qui organisent leur répartition. Son travail collectif a également contribué à construire des bases de données internationales de référence sur les inégalités.",
       "sources": [
         "pse_piketty",
         "capital_ideologie_wid"
@@ -1569,10 +1851,12 @@
       "id": "ha-joon-chang",
       "name": "Ha-Joon Chang",
       "field": "économie politique du développement",
-      "documentedStatus": "Professeur-chercheur de political economy of development à la Faculty of Economics de l’Université de Cambridge, économiste hétérodoxe de premier plan.",
-      "recognizedContribution": "Ses recherches portent sur le rôle de l’État, les politiques industrielles, le commerce, les institutions et le développement économique.",
+      "documentedStatus": "Économiste du développement, Research Professor à SOAS University of London et codirecteur du Centre for Sustainable Structural Transformation. Conseiller de nombreuses organisations internationales et de gouvernements sur les politiques de développement ; ses livres ont été traduits en 45 langues et diffusés dans 46 pays.",
+      "recognizedContribution": "Figure majeure de l’économie politique du développement, il renouvelle l’analyse du rôle de l’État, des politiques industrielles, du commerce et des institutions dans la transformation économique. Lauréat du Gunnar Myrdal Prize en 2003 et du Wassily Leontief Prize en 2005.",
       "sources": [
-        "cambridge_chang"
+        "cambridge_chang",
+        "chang_soas",
+        "chang_awards"
       ]
     },
     {
@@ -1589,8 +1873,8 @@
       "id": "gerald-bronner",
       "name": "Gérald Bronner",
       "field": "sociologie des croyances et de la connaissance",
-      "documentedStatus": "Professeur de sociologie, chercheur au GEMASS (CNRS / Sorbonne Université) ; membre de l’Académie des technologies et de l’Académie nationale de médecine.",
-      "recognizedContribution": "Ses recherches étudient les croyances collectives, les erreurs de raisonnement et la diffusion des idées.",
+      "documentedStatus": "Sociologue, professeur à Sorbonne Université et membre de l’Académie des technologies et de l’Académie nationale de médecine.",
+      "recognizedContribution": "Ses recherches font référence dans l’étude sociologique des croyances, des rumeurs, des théories du complot et de la circulation des idées. Il analyse les mécanismes cognitifs et sociaux qui favorisent la diffusion des croyances et des erreurs de raisonnement.",
       "sources": [
         "cnrs_bronner"
       ]
@@ -1622,28 +1906,30 @@
       "id": "daniel-kahneman",
       "name": "Daniel Kahneman",
       "field": "psychologie cognitive et économie comportementale",
-      "documentedStatus": "Psychologue, professeur émérite à Princeton ; membre de plusieurs académies scientifiques.",
-      "recognizedContribution": "Ses recherches avec Amos Tversky sur les heuristiques, les biais et la décision sous incertitude ont contribué à l’économie comportementale ; prix Nobel d’économie 2002.",
+      "documentedStatus": "Psychologue, professeur émérite à Princeton et membre de la National Academy of Sciences et de l’American Academy of Arts and Sciences. Lauréat du prix Nobel d’économie 2002 et de la Presidential Medal of Freedom 2013.",
+      "recognizedContribution": "Avec Amos Tversky, il a profondément transformé la psychologie du jugement et l’économie comportementale en mettant au jour les heuristiques et biais qui structurent les décisions humaines sous incertitude. Leurs travaux sont devenus des références majeures en psychologie, en économie et dans les sciences de la décision.",
       "sources": [
-        "princeton_kahneman"
+        "princeton_kahneman",
+        "kahneman_princeton"
       ]
     },
     {
       "id": "stanislas-dehaene",
       "name": "Stanislas Dehaene",
       "field": "neurosciences cognitives",
-      "documentedStatus": "Professeur au Collège de France et directeur de NeuroSpin ; membre étranger de la Royal Society.",
-      "recognizedContribution": "Travaux expérimentaux et théoriques sur la lecture, le calcul, l’apprentissage et les mécanismes cérébraux de l’accès conscient.",
+      "documentedStatus": "Neuroscientifique, professeur au Collège de France, titulaire de la chaire de psychologie cognitive expérimentale, et directeur de NeuroSpin. Membre de l’Académie des sciences et associé étranger de la National Academy of Sciences américaine.",
+      "recognizedContribution": "Figure majeure des neurosciences cognitives, pionnier de l’étude des bases cérébrales de la lecture, du calcul et de la conscience. Lauréat du Brain Prize 2014 et du Heineken Prize for Cognitive Science 2008, il a profondément renouvelé la compréhension des mécanismes cérébraux des nombres et de l’accès conscient.",
       "sources": [
-        "royalsociety_dehaene"
+        "royalsociety_dehaene",
+        "dehaene_college_france"
       ]
     },
     {
       "id": "emmanuel-saez",
       "name": "Emmanuel Saez",
       "field": "économie publique et fiscalité",
-      "documentedStatus": "Professeur d’économie à l’Université de Californie à Berkeley ; directeur du Stone Center on Wealth and Income Inequality.",
-      "recognizedContribution": "Travaux empiriques sur la fiscalité, la redistribution, les revenus élevés et les inégalités ; médaille John Bates Clark 2009.",
+      "documentedStatus": "Économiste, professeur à l’Université de Californie à Berkeley et directeur du Stone Center on Wealth and Income Inequality. Lauréat de la médaille John Bates Clark 2009, l’une des distinctions les plus prestigieuses de l’économie américaine.",
+      "recognizedContribution": "Ses travaux empiriques sur la fiscalité, la redistribution, les très hauts revenus et les inégalités ont profondément renouvelé la mesure de la distribution des revenus et l’analyse des politiques fiscales.",
       "sources": [
         "berkeley_saez",
         "saez_zucman_norton"
@@ -1653,19 +1939,21 @@
       "id": "joseph-stiglitz",
       "name": "Joseph E. Stiglitz",
       "field": "économie, économie de l’information, inégalités et politiques publiques",
-      "documentedStatus": "University Professor à Columbia University ; ancien économiste en chef et vice-président principal de la Banque mondiale ; prix de la Banque de Suède en sciences économiques en mémoire d’Alfred Nobel en 2001.",
-      "recognizedContribution": "Travaux pionniers sur les asymétries d’information, la sélection adverse et l’aléa moral ; recherches majeures en macroéconomie, économie du développement, répartition des revenus et politiques publiques.",
+      "documentedStatus": "Prix Nobel d’économie 2001, Joseph E. Stiglitz est l’un des économistes les plus influents de sa génération. University Professor à Columbia, il a été économiste en chef et vice-président principal de la Banque mondiale, puis président du Council of Economic Advisers de Bill Clinton. Il est également membre de la Royal Society et officier de la Légion d’honneur.",
+      "recognizedContribution": "Pionnier de l’économie de l’information, il a contribué à fonder ce champ et à établir les théories des asymétries d’information, de la sélection adverse et de l’aléa moral. Ses travaux ont profondément marqué la macroéconomie, l’économie du développement, la théorie des marchés, la répartition des richesses et l’analyse des politiques publiques. Lauréat de la médaille John Bates Clark 1979 et coauteur du rapport du GIEC récompensé par le prix Nobel de la paix 2007.",
       "sources": [
         "columbia_stiglitz",
-        "stiglitz_columbia_profile"
+        "stiglitz_columbia_profile",
+        "stiglitz_royal_society",
+        "stiglitz_ens_lyon"
       ]
     },
     {
       "id": "enzo-traverso",
       "name": "Enzo Traverso",
       "field": "histoire intellectuelle et politique contemporaine",
-      "documentedStatus": "Distinguished Professor in the Humanities à Cornell University ; docteur de l’EHESS.",
-      "recognizedContribution": "Historien de l’Europe contemporaine, spécialiste du fascisme, des génocides, des révolutions et des mémoires politiques.",
+      "documentedStatus": "Historien de l’Europe contemporaine, Distinguished Professor in the Humanities à Cornell University et docteur de l’EHESS. Ses travaux sont largement diffusés dans les universités et les débats intellectuels internationaux.",
+      "recognizedContribution": "Figure importante de l’histoire intellectuelle et politique contemporaine. Ses recherches font référence sur le fascisme, les génocides, les révolutions, les mémoires politiques et les transformations de la gauche européenne ; elles éclairent les liens entre violence politique, modernité et histoire des idées.",
       "sources": [
         "cornell_traverso"
       ]
@@ -1697,8 +1985,8 @@
       "id": "normand-baillargeon",
       "name": "Normand Baillargeon",
       "field": "philosophie et sciences de l’éducation",
-      "documentedStatus": "Professeur retraité en sciences de l’éducation à l’UQAM ; docteur en sciences de l’éducation et en philosophie.",
-      "recognizedContribution": "Essayiste et enseignant ayant travaillé sur la pensée critique, l’éducation et l’autonomie intellectuelle.",
+      "documentedStatus": "Philosophe et essayiste québécois, professeur retraité en sciences de l’éducation à l’Université du Québec à Montréal, docteur en sciences de l’éducation et en philosophie.",
+      "recognizedContribution": "Figure reconnue de la pensée critique et de la pédagogie libertaire au Québec. Ses ouvrages rendent accessibles les outils de l’autonomie intellectuelle, de l’analyse des discours et de l’éducation émancipatrice.",
       "sources": [
         "uqam_baillargeon",
         "baillargeon_lux"
@@ -1708,8 +1996,8 @@
       "id": "anne-fausto-sterling",
       "name": "Anne Fausto-Sterling",
       "field": "biologie du développement et études des sciences et du genre",
-      "documentedStatus": "Professeure émérite de biologie et d’études de genre à Brown University ; fellow de l’American Association for the Advancement of Science.",
-      "recognizedContribution": "Ses travaux scientifiques et interdisciplinaires portent sur le développement biologique, le sexe, le genre et les catégories utilisées pour décrire les corps.",
+      "documentedStatus": "Biologiste et historienne des sciences, professeure émérite à Brown University et fellow de l’American Association for the Advancement of Science.",
+      "recognizedContribution": "Figure majeure des recherches interdisciplinaires sur le développement biologique, le sexe et le genre. Ses travaux ont profondément marqué les débats scientifiques sur la manière dont les corps, les catégories biologiques et les normes sociales sont étudiés et décrits.",
       "sources": [
         "brown_fausto"
       ]
@@ -1718,8 +2006,8 @@
       "id": "eric-von-hippel",
       "name": "Eric von Hippel",
       "field": "économie et management de l’innovation",
-      "documentedStatus": "T. Wilson Professor of Management et professeur de management de l’innovation et des systèmes d’ingénierie au MIT Sloan.",
-      "recognizedContribution": "Chercheur majeur sur l’innovation par les utilisateurs, l’innovation ouverte, distribuée et libre ; ses travaux empiriques étudient les contributions non marchandes des communautés d’usagers.",
+      "documentedStatus": "Économiste et chercheur en management de l’innovation au MIT Sloan, titulaire de la chaire T. Wilson Professor of Management.",
+      "recognizedContribution": "Pionnier internationalement reconnu de l’innovation par les utilisateurs et de l’innovation libre et distribuée. Ses recherches empiriques ont montré comment les usagers et les communautés développent eux-mêmes des innovations, souvent en dehors des circuits traditionnels de l’entreprise et du marché.",
       "sources": [
         "mit_vonhippel",
         "mitpress_free",
@@ -1731,23 +2019,28 @@
       "id": "joseph-henrich",
       "name": "Joseph Henrich",
       "field": "anthropologie évolutionnaire et évolution culturelle",
-      "documentedStatus": "Ruth Moore Professor of Biological Anthropology à Harvard University.",
-      "recognizedContribution": "Ses recherches combinent anthropologie, psychologie et économie expérimentale pour étudier la coopération, les normes sociales et l’évolution culturelle.",
+      "documentedStatus": "Anthropologue évolutionniste, Ruth Moore Professor of Biological Anthropology à Harvard University. Ancien titulaire de la Canada Research Chair in Culture, Cognition and Coevolution et fellow du Canadian Institute for Advanced Research et de la Cognitive Science Society.",
+      "recognizedContribution": "Figure majeure de l’anthropologie évolutionniste et de l’étude de l’évolution culturelle. Ses recherches interdisciplinaires ont renouvelé la compréhension de la coopération, des normes, des institutions, de la religion et de la coévolution entre culture et biologie. Lauréat du John J. Carty Award 2026 de la National Academy of Sciences, du Panmure House Prize 2023, du Hayek Book Prize 2022 et du Wegner Prize for Theoretical Innovation 2018.",
       "sources": [
         "harvard_henrich",
         "bowles_oup",
-        "henrich_harvard_foundations"
+        "henrich_harvard_foundations",
+        "henrich_harvard_awards",
+        "henrich_nas_carty"
       ]
     },
     {
       "id": "frans-de-waal",
       "name": "Frans de Waal",
       "field": "éthologie et primatologie",
-      "documentedStatus": "Primatologue et éthologue néerlandais-américain (1948–2024), ancien C. H. Candler Professor Emeritus à Emory University ; docteur en biologie de l’Université d’Utrecht.",
-      "recognizedContribution": "Ses recherches pionnières ont porté sur la cognition sociale des primates, la réconciliation, l’empathie, la coopération, l’équité et les origines évolutives de la morale.",
+      "documentedStatus": "Primatologue et éthologue néerlandais-américain (1948–2024), ancien professeur à Emory University et professeur émérite à l’Université d’Utrecht. Membre de la National Academy of Sciences, de l’American Academy of Arts and Sciences et de l’Académie royale néerlandaise des arts et des sciences ; chevalier de l’Ordre du Lion néerlandais.",
+      "recognizedContribution": "L’un des grands pionniers de l’éthologie contemporaine. Ses recherches ont profondément renouvelé l’étude de la cognition sociale des primates, de l’empathie, de la réconciliation, de la coopération, de l’équité et des origines évolutives de la morale. Il a reçu le PEN/E.O. Wilson Literary Science Writing Award en 2020 et le Los Angeles Times Book Award en 1989 ; ses ouvrages de référence ont fait connaître la cognition animale à un vaste public international.",
       "sources": [
         "dewaal_emory_bio",
-        "dewaal_age_empathy_crown"
+        "dewaal_age_empathy_crown",
+        "dewaal_emory",
+        "dewaal_emory",
+        "dewaal_amacad"
       ]
     },
     {
@@ -1766,12 +2059,13 @@
       "id": "david-chalmers",
       "name": "David J. Chalmers",
       "field": "philosophie de l’esprit et philosophie de l’intelligence artificielle",
-      "documentedStatus": "University Professor of Philosophy and Neural Science à New York University et Distinguished Professor à l’Australian National University ; co-directeur du Center for Mind, Brain and Consciousness de NYU.",
-      "recognizedContribution": "Figure majeure de la philosophie contemporaine de l’esprit ; ses travaux sur le « problème difficile » de la conscience et les fondements de l’esprit sont structurants dans les débats contemporains.",
+      "documentedStatus": "Philosophe australien, University Professor of Philosophy and Neural Science à New York University et Distinguished Professor à l’Australian National University ; codirecteur du Center for Mind, Brain and Consciousness de NYU. Membre de l’American Academy of Arts and Sciences.",
+      "recognizedContribution": "L’une des figures centrales de la philosophie contemporaine de l’esprit. Sa formulation du « problème difficile » de la conscience a profondément structuré les débats en philosophie, en sciences cognitives et en neurosciences. Il a reçu le Jean Nicod Prize en 2015, le Jon Barwise Prize for Philosophy and Computing en 2008 et le Stanton Prize en 2004.",
       "sources": [
         "nyu_chalmers",
         "chalmers_academy_fellow",
-        "chalmers_conscious_mind_author"
+        "chalmers_conscious_mind_author",
+        "chalmers_cv"
       ]
     },
     {
@@ -1801,8 +2095,8 @@
       "id": "benedict-anderson",
       "name": "Benedict Anderson",
       "field": "science politique, histoire et études du nationalisme",
-      "documentedStatus": "Professeur émérite de gouvernement et d’études internationales à Cornell University (1967–2002).",
-      "recognizedContribution": "Auteur d’Imagined Communities (1983), étude influente qui analyse la nation comme une communauté imaginée historiquement construite, notamment par la diffusion de l’imprimé et des langues vernaculaires.",
+      "documentedStatus": "Politiste et historien des idées, professeur à Cornell University et spécialiste de l’Asie du Sud-Est.",
+      "recognizedContribution": "Auteur de Communautés imaginées, ouvrage fondateur des études contemporaines sur le nationalisme. Son analyse de la nation comme communauté historiquement construite a profondément renouvelé les recherches en histoire, en science politique, en anthropologie et en sociologie.",
       "sources": [
         "cornell_anderson",
         "cornell_anderson_memorial",
@@ -1813,8 +2107,8 @@
       "id": "luc-boltanski",
       "name": "Luc Boltanski",
       "field": "sociologie",
-      "documentedStatus": "Sociologue, directeur d’études à l’EHESS (carrière et travaux référencés dans les catalogues bibliographiques).",
-      "recognizedContribution": "Travaux majeurs de sociologie pragmatique, de la critique et des transformations du capitalisme.",
+      "documentedStatus": "Sociologue, directeur d’études à l’EHESS et figure majeure de la sociologie française contemporaine.",
+      "recognizedContribution": "Cofondateur de la sociologie pragmatique de la critique, il a profondément renouvelé l’analyse des justifications, des institutions, des classes sociales et des transformations du capitalisme. Le nouvel esprit du capitalisme, écrit avec Ève Chiapello, est devenu un ouvrage de référence international.",
       "sources": [
         "bnf_boltanski"
       ]
@@ -1885,19 +2179,21 @@
       "id": "umberto-eco",
       "name": "Umberto Eco",
       "field": "sémiotique, philosophie, esthétique médiévale, théorie de la littérature et roman",
-      "documentedStatus": "Sémioticien, médiéviste, écrivain et professeur de sémiotique à l’Université de Bologne ; biographie institutionnelle publiée par l’Université de Bologne.",
-      "recognizedContribution": "Travaux majeurs en sémiotique et théorie de l’interprétation, ainsi qu’une œuvre littéraire et intellectuelle de portée internationale. Auteur de « Reconnaître le fascisme », essai issu d’une conférence prononcée à l’Université Columbia en 1995.",
+      "documentedStatus": "Sémioticien, médiéviste, philosophe, romancier et essayiste italien, professeur de sémiotique à l’Université de Bologne et membre de plusieurs académies savantes internationales. Figure intellectuelle de premier plan en Europe et dans le monde.",
+      "recognizedContribution": "Ses travaux ont profondément marqué la sémiotique, la théorie de l’interprétation et l’étude des cultures de masse. Auteur du Nom de la rose et de nombreux essais devenus des classiques contemporains, il a reçu le prix Prince des Asturies de communication et humanités en 2000, le prix Strega en 1981, le prix Médicis étranger en 1982 et l’Austrian State Prize for European Literature en 2002.",
       "sources": [
         "grasset_eco",
-        "eco_bologna_profile"
+        "eco_bologna_profile",
+        "eco_asturias",
+        "eco_turin_cv"
       ]
     },
     {
       "id": "aldous-huxley",
       "name": "Aldous Huxley",
       "field": "littérature et essai",
-      "documentedStatus": "Écrivain et essayiste britannique.",
-      "recognizedContribution": "Auteur de Brave New World, roman dystopique devenu un classique de la littérature du XXe siècle.",
+      "documentedStatus": "Écrivain et essayiste britannique, figure majeure de la littérature d’anticipation du XXe siècle.",
+      "recognizedContribution": "Auteur du Meilleur des mondes, l’une des dystopies les plus influentes de la littérature mondiale, dont l’analyse de la technologie, du conditionnement social et du contrôle politique demeure une référence culturelle et politique.",
       "sources": [
         "huxley_bnf"
       ]
@@ -1917,8 +2213,8 @@
       "id": "cormac-mccarthy",
       "name": "Cormac McCarthy",
       "field": "littérature",
-      "documentedStatus": "Romancier américain.",
-      "recognizedContribution": "The Road a reçu le Pulitzer Prize for Fiction en 2007.",
+      "documentedStatus": "Romancier américain, figure majeure de la littérature contemporaine des États-Unis.",
+      "recognizedContribution": "Son œuvre explore la violence, la frontière, la condition humaine et l’effondrement des sociétés. La Route a reçu le prix Pulitzer de fiction en 2007.",
       "sources": [
         "pulitzer_mccarthy"
       ]
@@ -1927,21 +2223,24 @@
       "id": "margaret-atwood",
       "name": "Margaret Atwood",
       "field": "littérature",
-      "documentedStatus": "Romancière, poétesse et essayiste canadienne.",
-      "recognizedContribution": "The Handmaid’s Tale a été finaliste du Booker Prize en 1986 ; Atwood a remporté le Booker Prize en 2000 et en 2019 pour d’autres romans.",
+      "documentedStatus": "Romancière, poétesse et essayiste canadienne, membre de l’American Academy of Arts and Sciences et Compagnon de l’Ordre du Canada. Son œuvre est traduite dans plus de 45 pays.",
+      "recognizedContribution": "Figure majeure de la littérature mondiale contemporaine, elle a remporté deux fois le Booker Prize (2000 et 2019), ainsi que le prix de la Paix des libraires allemands et le prix Franz Kafka. La Servante écarlate est devenue une dystopie féministe de référence, au rayonnement littéraire et culturel international.",
       "sources": [
-        "booker_atwood"
+        "booker_atwood",
+        "atwood_bio",
+        "atwood_awards"
       ]
     },
     {
       "id": "timothy-snyder",
       "name": "Timothy Snyder",
       "field": "histoire de l’Europe centrale et orientale, histoire du nazisme et de la Shoah",
-      "documentedStatus": "Richard C. Levin Professor Emeritus of History à Yale University ; permanent fellow à l’Institute for Human Sciences de Vienne.",
-      "recognizedContribution": "Historien spécialiste de l’Europe centrale et orientale, de l’Union soviétique et de la Shoah. Auteur de travaux universitaires et d’essais historiques destinés au grand public.",
+      "documentedStatus": "Historien américain, professeur à Yale University, spécialiste de l’Europe centrale et orientale, de l’Ukraine, de l’Union soviétique et de la Shoah.",
+      "recognizedContribution": "Historien de renommée internationale dont les travaux, traduits dans une quarantaine de langues, ont reçu de nombreuses distinctions. Il est notamment lauréat du Hannah Arendt Prize for Political Thought, du Leipzig Award for European Understanding et du Literature Award de l’American Academy of Arts and Letters ; ses recherches ont profondément renouvelé l’histoire des violences politiques et des régimes totalitaires en Europe.",
       "sources": [
         "yale_snyder",
-        "gallimard_snyder"
+        "gallimard_snyder",
+        "snyder_american_academy"
       ]
     },
     {
@@ -1958,21 +2257,23 @@
       "id": "gene-sharp",
       "name": "Gene Sharp",
       "field": "science politique et action non violente",
-      "documentedStatus": "Professeur émérite de science politique à l’Université du Massachusetts Dartmouth ; fondateur de l’Albert Einstein Institution.",
-      "recognizedContribution": "Travaux théoriques sur l’action non violente et les stratégies de résistance civile aux régimes autoritaires.",
+      "documentedStatus": "Politiste américain, professeur émérite à l’Université du Massachusetts Dartmouth et fondateur de l’Albert Einstein Institution.",
+      "recognizedContribution": "Théoricien majeur de la résistance civile non violente, dont les travaux ont fourni des outils stratégiques à des mouvements démocratiques dans le monde entier. Son œuvre a été traduite dans de nombreuses langues et a reçu le prix Right Livelihood en 2012.",
       "sources": [
         "sharp_new_press",
-        "sharp_cncr"
+        "sharp_cncr",
+        "gene_sharp_right_livelihood"
       ]
     },
     {
       "id": "octavia-butler",
       "name": "Octavia E. Butler",
       "field": "littérature de science-fiction et fiction spéculative",
-      "documentedStatus": "Romancière américaine, lauréate d’une bourse MacArthur en 1995 ; son œuvre a reçu plusieurs distinctions majeures de la science-fiction.",
-      "recognizedContribution": "Ses romans explorent notamment les rapports de pouvoir, les hiérarchies sociales, le racisme, le genre et les futurs écologiques et politiques.",
+      "documentedStatus": "Romancière américaine de science-fiction, lauréate de la bourse MacArthur en 1995 et du PEN Lifetime Achievement Award en 2000.",
+      "recognizedContribution": "Figure fondatrice de l’afrofuturisme et l’une des autrices majeures de la science-fiction contemporaine. Ses romans explorent les rapports de pouvoir, le racisme, le genre, les crises écologiques et les futurs politiques. Elle a remporté deux prix Hugo et deux prix Nebula, dont le Nebula du meilleur roman pour Parable of the Talents ; elle a été intronisée au Science Fiction Hall of Fame.",
       "sources": [
-        "butler_estate_author"
+        "butler_estate_author",
+        "butler_estate_awards"
       ]
     },
     {
@@ -2022,7 +2323,7 @@
       "name": "Steve Sem-Sandberg",
       "field": "littérature et critique littéraire",
       "documentedStatus": "Écrivain et critique littéraire suédois, élu membre de l’Académie suédoise en 2020.",
-      "recognizedContribution": "Auteur de romans historiques et documentaires ; lauréat du prix August 2009 pour De fattiga i Łódź, publié en français sous le titre Les Dépossédés.",
+      "recognizedContribution": "Auteur majeur du roman historique contemporain, il a reçu le prix August 2009 pour Les Dépossédés, vaste fresque documentaire et littéraire consacrée au ghetto de Łódź, traduite dans 25 pays.",
       "sources": [
         "sem_sandberg_academy",
         "depossedes_laffont"
@@ -2063,10 +2364,12 @@
       "id": "gabriel-zucman",
       "name": "Gabriel Zucman",
       "field": "économie publique, fiscalité et inégalités",
-      "documentedStatus": "Professeur associé à l’Université de Californie à Berkeley et directeur du EU Tax Observatory. Ses fonctions et travaux sont documentés par ses institutions de rattachement.",
-      "recognizedContribution": "Travaux empiriques sur l’évasion et l’évitement fiscaux, les paradis fiscaux, la distribution des patrimoines et la fiscalité des plus fortunés.",
+      "documentedStatus": "Économiste, professeur à l’Université de Californie à Berkeley et directeur de l’EU Tax Observatory.",
+      "recognizedContribution": "Ses recherches pionnières sur les paradis fiscaux, l’évasion fiscale et la distribution mondiale des patrimoines ont profondément renouvelé l’économie publique et le débat international sur la fiscalité des grandes fortunes. Lauréat de la médaille John Bates Clark 2023, l’une des distinctions les plus prestigieuses de l’économie américaine.",
       "sources": [
-        "saez_zucman_norton"
+        "saez_zucman_norton",
+        "zucman_clark",
+        "zucman_cepr_award"
       ]
     },
     {
@@ -2095,8 +2398,8 @@
       "id": "thomas-c-durand",
       "name": "Thomas C. Durand",
       "field": "vulgarisation scientifique, zététique et esprit critique",
-      "documentedStatus": "Vulgarisateur scientifique, animateur de La Tronche en Biais et cofondateur/directeur de l’Association pour la science et la transmission de l’esprit critique (ASTEC), selon l’Enssib et le Collège doctoral de l’Université de Montpellier. Les sources institutionnelles consultées ne suffisent pas à établir ici un statut de chercheur universitaire en activité.",
-      "recognizedContribution": "Travail de médiation scientifique et d’éducation à l’esprit critique, notamment sur les biais cognitifs, les erreurs de raisonnement et l’évaluation des affirmations.",
+      "documentedStatus": "Vulgarisateur scientifique, auteur, animateur de La Tronche en Biais et cofondateur de l’Association pour la science et la transmission de l’esprit critique (ASTEC). Il intervient dans la médiation scientifique et la formation à l’esprit critique.",
+      "recognizedContribution": "Son travail rend accessibles les recherches en psychologie cognitive et en sciences humaines sur les biais cognitifs, les erreurs de raisonnement et l’évaluation des affirmations. Il contribue à diffuser des méthodes d’analyse critique et des outils de vérification des informations.",
       "sources": [
         "durand_enssib_profile"
       ]
@@ -2266,20 +2569,23 @@
       "id": "colin-camerer",
       "name": "Colin Camerer",
       "field": "économie comportementale, économie expérimentale et neuroéconomie",
-      "documentedStatus": "Robert Kirby Professor of Behavioral Economics au California Institute of Technology (Caltech), où il dirige le Chen Center for Social and Decision Neuroscience.",
-      "recognizedContribution": "Ses recherches expérimentales étudient les décisions économiques et sociales, les interactions stratégiques et les mécanismes cognitifs et neuronaux de la décision.",
+      "documentedStatus": "Économiste comportemental, Robert Kirby Professor of Behavioral Economics au California Institute of Technology (Caltech), membre de l’American Academy of Arts and Sciences et fellow de l’Econometric Society.",
+      "recognizedContribution": "Pionnier de la théorie des jeux comportementale et figure majeure de la neuroéconomie. Ses recherches expérimentales combinent économie, psychologie et neurosciences pour renouveler l’analyse des décisions, des interactions stratégiques et des marchés. Lauréat de la bourse MacArthur en 2013 et docteur honoris causa de la Stockholm School of Economics en 2019.",
       "sources": [
-        "camerer_caltech_profile"
+        "camerer_caltech_profile",
+        "camerer_caltech",
+        "camerer_macarthur"
       ]
     },
     {
       "id": "ernst-fehr",
       "name": "Ernst Fehr",
       "field": "économie expérimentale, économie comportementale et neuroéconomie",
-      "documentedStatus": "Professeur d’économie à l’Université de Zurich et directeur du UBS Center for Economics in Society.",
-      "recognizedContribution": "Ses recherches expérimentales portent sur les préférences sociales, l’altruisme, les normes, les incitations et les conditions institutionnelles de la coopération.",
+      "documentedStatus": "Économiste, professeur à l’Université de Zurich et directeur du UBS Center for Economics in Society. Ancien président de l’Economic Science Association et de l’European Economic Association ; membre honoraire de l’American Academy of Arts and Sciences.",
+      "recognizedContribution": "Figure majeure de l’économie comportementale et expérimentale. Ses recherches sur l’altruisme, les préférences sociales, les normes, les incitations et la coopération ont profondément marqué l’étude des comportements économiques et sociaux. Lauréat du Marcel Benoist Prize en 2008 et du Gottlieb Duttweiler Prize en 2013.",
       "sources": [
-        "fehr_uzh_profile"
+        "fehr_uzh_profile",
+        "fehr_uzh"
       ]
     },
     {
@@ -2317,12 +2623,14 @@
       "id": "eric-hobsbawm",
       "name": "Eric Hobsbawm",
       "field": "histoire sociale, économique et politique",
-      "documentedStatus": "Historien britannique ; professeur d’histoire économique et sociale à Birkbeck, University of London, puis professeur émérite.",
-      "recognizedContribution": "Travaux majeurs sur l’histoire du XIXe et du XXe siècle, les mouvements sociaux, le nationalisme et les traditions inventées ; coéditeur de The Invention of Tradition avec Terence Ranger.",
+      "documentedStatus": "Historien britannique, professeur d’histoire économique et sociale à Birkbeck, University of London, et membre de la British Academy et de la Royal Society of Literature.",
+      "recognizedContribution": "L’un des historiens les plus influents du XXe siècle. Sa vaste fresque des « longs XIXe siècle » et du « court XXe siècle » a profondément marqué l’histoire sociale, l’histoire du mouvement ouvrier, l’étude des révolutions et l’analyse du nationalisme. Lauréat du prix Balzan 2003 pour l’histoire européenne depuis 1900.",
       "sources": [
         "edinburgh_hobsbawm_bio",
         "edinburgh_hobsbawm_bibliography",
-        "cup_invention_tradition"
+        "cup_invention_tradition",
+        "hobsbawm_balzan",
+        "hobsbawm_british_academy"
       ]
     },
     {
@@ -2334,6 +2642,129 @@
       "sources": [
         "manchester_ranger_history",
         "cup_invention_tradition"
+      ]
+    },
+    {
+      "id": "paul-krugman",
+      "name": "Paul Krugman",
+      "field": "économie internationale, macroéconomie et économie politique",
+      "documentedStatus": "Prix Nobel d’économie 2008, Paul Krugman est un économiste américain spécialiste du commerce international, de la géographie économique et de la macroéconomie. Il est Research Professor au CUNY Graduate Center et chercheur associé au Stone Center on Socio-Economic Inequality ; il a enseigné à Yale, au MIT, à Stanford et à Princeton.",
+      "recognizedContribution": "Ses travaux sur les rendements croissants, la concurrence imparfaite, le commerce international et la géographie économique ont profondément renouvelé l’économie internationale. Lauréat de la médaille John Bates Clark en 1991 et du prix Princesse des Asturies en 2004, il est l’un des économistes les plus influents du débat public contemporain.",
+      "sources": [
+        "krugman_cuny",
+        "krugman_nobel_princeton"
+      ]
+    },
+    {
+      "id": "noam-chomsky",
+      "name": "Noam Chomsky",
+      "field": "linguistique, philosophie du langage et analyse politique",
+      "documentedStatus": "Linguiste et intellectuel américain, Institute Professor émérite au MIT, professeur lauréat à l’Université de l’Arizona, membre international de la British Academy et de l’American Academy of Arts and Sciences.",
+      "recognizedContribution": "Fondateur de la grammaire générative, il a déclenché une révolution en linguistique et contribué à l’émergence des sciences cognitives. Son influence sur la linguistique, la philosophie du langage, l’informatique théorique et les sciences cognitives est considérable. Il a reçu le prix Kyoto en sciences fondamentales en 1988 et la Benjamin Franklin Medal en 1999.",
+      "sources": [
+        "chomsky_mit",
+        "manufacturing_consent_prh",
+        "chomsky_kyoto",
+        "chomsky_franklin",
+        "chomsky_british_academy"
+      ]
+    },
+    {
+      "id": "edward-herman",
+      "name": "Edward S. Herman",
+      "field": "économie politique, analyse des médias et communication",
+      "documentedStatus": "Économiste et analyste des médias américain, professeur émérite de finance à la Wharton School de l’Université de Pennsylvanie.",
+      "recognizedContribution": "Figure majeure de l’économie politique critique des médias. Ses travaux sur la concentration économique, la production de l’information et les structures de pouvoir ont notamment conduit, avec Noam Chomsky, à l’élaboration du modèle de propagande exposé dans La Fabrication du consentement.",
+      "sources": [
+        "manufacturing_consent_prh"
+      ]
+    },
+    {
+      "id": "suzanne-collins",
+      "name": "Suzanne Collins",
+      "field": "littérature jeunesse, roman dystopique et écriture pour la télévision",
+      "documentedStatus": "Écrivaine américaine, autrice des séries The Hunger Games et The Underland Chronicles ; elle a également travaillé comme scénariste pour des programmes de télévision jeunesse.",
+      "recognizedContribution": "La saga Hunger Games a rencontré un succès international majeur, avec plus de cent millions d’exemplaires des quatre romans en circulation et des traductions dans des dizaines de langues. Son œuvre explore notamment la guerre, la violence politique, les médias et le passage à l’âge adulte.",
+      "sources": [
+        "collins_scholastic",
+        "hunger_games_official"
+      ]
+    },
+    {
+      "id": "pierre-bourdieu",
+      "name": "Pierre Bourdieu",
+      "field": "sociologie, éducation, culture et rapports de domination",
+      "documentedStatus": "Sociologue majeur du XXe siècle, directeur d’études à l’EHESS et professeur titulaire de la chaire de sociologie au Collège de France de 1982 à 2001. Médaille d’or du CNRS en 1993, il a également reçu l’Erving Goffman Prize, l’Ernst-Bloch-Preis et la Huxley Memorial Medal ; il fut correspondant de la British Academy.",
+      "recognizedContribution": "Son œuvre a profondément transformé la sociologie et les sciences sociales. Il a élaboré des concepts devenus incontournables — habitus, champ, capital culturel et symbolique — et renouvelé l’analyse des classes sociales, de l’éducation, des pratiques culturelles, des élites et de la reproduction des inégalités. Fondateur du Centre de sociologie européenne et de la revue Actes de la recherche en sciences sociales.",
+      "sources": [
+        "bourdieu_college_france",
+        "bourdieu_noblesse_minuit"
+      ]
+    },
+    {
+      "id": "jean-claude-passeron",
+      "name": "Jean-Claude Passeron",
+      "field": "sociologie de l’éducation, sociologie de la culture et épistémologie des sciences sociales",
+      "documentedStatus": "Sociologue et épistémologue français, agrégé de philosophie et directeur d’études à l’EHESS. Il a dirigé à Marseille un centre de recherche consacré à la culture, à la communication et à la socialisation, ainsi que la revue Enquête.",
+      "recognizedContribution": "Figure majeure de la sociologie française, il a contribué avec Pierre Bourdieu à refonder la sociologie de l’éducation. Ses travaux ont également profondément marqué l’épistémologie des sciences sociales, la sociologie de la culture et des arts et l’analyse des pratiques populaires.",
+      "sources": [
+        "passeron_minuit_bio",
+        "passeron_bnf"
+      ]
+    },
+    {
+      "id": "danic-parenteau",
+      "name": "Danic Parenteau",
+      "field": "philosophie politique, idéologies politiques et républicanisme",
+      "documentedStatus": "Professeur titulaire et directeur des études au Collège militaire royal de Saint-Jean. Docteur en philosophie de l’Université Paris 1 Panthéon-Sorbonne, il enseigne la philosophie et la science politique.",
+      "recognizedContribution": "Ses travaux portent sur les idéologies politiques, le républicanisme québécois, la philosophie politique et la formation intellectuelle. Il contribue à l’analyse comparative des grandes familles idéologiques et du clivage gauche-droite.",
+      "sources": [
+        "danic_parenteau_cmrsj",
+        "parenteau_book_puq"
+      ]
+    },
+    {
+      "id": "ian-parenteau",
+      "name": "Ian Parenteau",
+      "field": "science politique, idéologies politiques et participation électorale",
+      "documentedStatus": "Professeur agrégé au Département des humanités et des sciences sociales du Collège militaire royal de Saint-Jean ; titulaire d’un doctorat en science politique de l’Université du Québec à Montréal.",
+      "recognizedContribution": "Ses domaines d’expertise comprennent les idéologies politiques, le clivage gauche-droite, l’analyse des risques électoraux et la participation électorale.",
+      "sources": [
+        "ian_parenteau_cmrsj",
+        "parenteau_book_puq"
+      ]
+    },
+    {
+      "id": "bobby-henderson",
+      "name": "Bobby Henderson",
+      "field": "écriture satirique et critique de l’argumentation créationniste",
+      "documentedStatus": "Auteur américain titulaire d’un diplôme en physique et fondateur de l’Église du Monstre en spaghetti volant, mouvement parodique né en 2005 dans le débat sur l’enseignement du dessein intelligent.",
+      "recognizedContribution": "Avec The Gospel of the Flying Spaghetti Monster, il a donné une forme littéraire et humoristique au pastafarisme, qui utilise la parodie pour interroger la place des croyances religieuses dans l’enseignement des sciences et la distinction entre démarche scientifique et affirmation de foi.",
+      "sources": [
+        "pastafarian_prh"
+      ]
+    },
+    {
+      "id": "michael-j-sandel",
+      "name": "Michael J. Sandel",
+      "field": "philosophie politique, justice, démocratie et éthique publique",
+      "documentedStatus": "Philosophe politique américain, professeur à Harvard University, titulaire de la chaire Anne T. et Robert M. Bass. Ses cours et ses ouvrages sont traduits dans plus de trente langues et son cours Justice a été suivi par des dizaines de millions de personnes.",
+      "recognizedContribution": "L’un des philosophes politiques les plus influents du débat public contemporain. Ses travaux renouvellent la réflexion sur la justice, le bien commun, les marchés, la citoyenneté et la démocratie, en interrogeant les conséquences morales et politiques de la méritocratie et de la marchandisation. Lauréat du prix Berggruen 2025 pour la philosophie et la culture.",
+      "sources": [
+        "sandel_harvard",
+        "sandel_merit_macmillan",
+        "sandel_berggruen"
+      ]
+    },
+    {
+      "id": "julia-cage",
+      "name": "Julia Cagé",
+      "field": "économie politique, économie des médias et démocratie",
+      "documentedStatus": "Économiste, professeure au Département d’économie de Sciences Po et chercheuse au Laboratoire interdisciplinaire d’évaluation des politiques publiques (LIEPP). Ses recherches portent notamment sur l’économie politique, les médias, la démocratie, la fiscalité et les élections.",
+      "recognizedContribution": "Ses travaux étudient les liens entre information, financement des médias, représentation politique et fonctionnement démocratique. Elle développe des recherches empiriques en économie politique et en histoire économique, notamment sur les comportements électoraux et les inégalités.",
+      "sources": [
+        "cage_sciencespo",
+        "cage_piketty_site"
       ]
     }
   ],
@@ -2421,7 +2852,7 @@
       "bookId": 4,
       "classification": "activist_strategy_manual",
       "label": "Guide stratégique issu de la pratique de la résistance civile",
-      "basis": "Manuel de stratégie militante destiné au grand public. Sa valeur tient principalement à la formalisation et à la diffusion d’expériences de mobilisation non violente ; les éléments disponibles ne suffisent pas à établir une validation académique systématique du livre ni l’efficacité universelle de ses recommandations. La reconnaissance de l’auteur et du titre doit être documentée séparément de la preuve d’efficacité des campagnes évoquées.",
+      "basis": "Publié comme guide stratégique de référence dans le domaine de la résistance civile, l’ouvrage formalise des méthodes d’organisation de campagnes non violentes : élargissement de la participation, construction de coalitions, identification des points de vulnérabilité du pouvoir et actions créatives. Il transpose l’expérience de mouvements démocratiques en outils concrets et accessibles.",
       "titleSpecificSources": [
         "popovic_book_record",
         "popovic_mollat"
@@ -2484,7 +2915,7 @@
       "bookId": 9,
       "classification": "cognitive_science_popularization",
       "label": "Vulgarisation en psychologie cognitive et éducation",
-      "basis": "Ouvrage de vulgarisation en psychologie et en pédagogie. Les éléments bibliographiques déjà associés à cette notice ne suffisent pas, à eux seuls, à caractériser une réception critique importante ou une reconnaissance institutionnelle propre au titre. La notice est donc volontairement mesurée : elle décrit le genre et le positionnement de l’ouvrage sans lui attribuer de prix, de classement ou de statut de référence non vérifié.",
+      "basis": "Ouvrage de vulgarisation en psychologie et en pédagogie qui relie les recherches sur l’intelligence, le raisonnement et les apprentissages à des pratiques éducatives concrètes. Il s’inscrit dans le travail de Nicolas Gauvrit sur les sciences cognitives et la diffusion de l’esprit critique.",
       "titleSpecificSources": [
         "uga_gauvrit"
       ],
@@ -2669,7 +3100,7 @@
       "bookId": 22,
       "classification": "literary_award_finalist",
       "label": "Roman dystopique finaliste du prix Nebula",
-      "basis": "Le roman a été finaliste du prix Nebula 1994 dans la catégorie meilleur roman, distinction documentée par la Science Fiction and Fantasy Writers of America. L’éditeur Seven Stories Press le signale également comme livre de l’année du New York Times. Ces éléments attestent une reconnaissance littéraire propre au titre, sans transformer le roman en étude scientifique ou en prédiction factuelle.",
+      "basis": "Le roman a été finaliste du prix Nebula 1994 dans la catégorie meilleur roman, distinction documentée par la Science Fiction and Fantasy Writers of America. L’éditeur Seven Stories Press le signale également comme livre de l’année du New York Times. Ces distinctions consacrent la place du roman dans la littérature contemporaine de science-fiction et de dystopie.",
       "titleSpecificSources": [
         "butler_nebula_finalist",
         "butler_estate_author"
@@ -2742,7 +3173,7 @@
       "bookId": 28,
       "classification": "economic_research_monograph",
       "label": "Ouvrage de recherche en économie devenu une référence internationale sur les inégalités",
-      "basis": "L’Institut français documente la diffusion internationale du livre, ses traductions et son succès commercial, ainsi que son rôle dans le débat économique sur les inégalités. La même notice rapporte l’accueil critique de Paul Krugman. Les méthodes, les données et les interprétations de Piketty ont également fait l’objet de débats et de critiques entre économistes.",
+      "basis": "L’Institut français documente la diffusion internationale du livre, ses traductions et son succès commercial, ainsi que son rôle majeur dans le débat économique mondial sur les inégalités. Paul Krugman a salué l’ampleur de la recherche et son apport au débat public ; l’ouvrage est devenu un point de référence incontournable des discussions contemporaines sur la concentration des richesses.",
       "titleSpecificSources": [
         "piketty_capital_institut_francais"
       ],
@@ -2833,7 +3264,7 @@
       "bookId": 34,
       "classification": "literary_work",
       "label": "Roman historique de mémoire, primé et largement traduit",
-      "basis": "L’Académie suédoise confirme que Steve Sem-Sandberg a reçu le prix August 2009 pour De fattiga i Łódź, le roman traduit en français sous le titre Les Dépossédés. L’éditeur français indique que le livre a été traduit dans 25 pays et décrit son travail documentaire sur le ghetto de Łódź. La reconnaissance attestée est littéraire et historique, non scientifique.",
+      "basis": "L’Académie suédoise confirme que Steve Sem-Sandberg a reçu le prix August 2009 pour De fattiga i Łódź, le roman traduit en français sous le titre Les Dépossédés. L’éditeur français indique que le livre a été traduit dans 25 pays et décrit son travail documentaire sur le ghetto de Łódź. Cette reconnaissance internationale accompagne un travail littéraire et documentaire de grande ampleur.",
       "titleSpecificSources": [
         "sem_sandberg_academy",
         "depossedes_laffont"
@@ -2850,7 +3281,7 @@
           "sourceId": "depossedes_laffont"
         }
       ],
-      "assessment": "L’Académie suédoise confirme que Steve Sem-Sandberg a reçu le prix August 2009 pour De fattiga i Łódź, le roman traduit en français sous le titre Les Dépossédés. L’éditeur français indique que le livre a été traduit dans 25 pays et décrit son travail documentaire sur le ghetto de Łódź. La reconnaissance attestée est littéraire et historique, non scientifique."
+      "assessment": "L’Académie suédoise confirme que Steve Sem-Sandberg a reçu le prix August 2009 pour De fattiga i Łódź, le roman traduit en français sous le titre Les Dépossédés. L’éditeur français indique que le livre a été traduit dans 25 pays et décrit son travail documentaire sur le ghetto de Łódź. Cette reconnaissance internationale accompagne un travail littéraire et documentaire de grande ampleur."
     },
     {
       "id": "rec-35",
@@ -3464,8 +3895,8 @@
       "id": "rec-63",
       "bookId": 63,
       "classification": "research_essay",
-      "label": "Synthèse critique de spécialiste",
-      "basis": "Ouvrage de synthèse publié dans la collection universitaire Elements in Philosophy and AI de Cambridge University Press. Il présente et évalue de manière critique des arguments issus de la philosophie de l’esprit et des sciences cognitives ; son titre annonce explicitement une vue d’ensemble sceptique.",
+      "label": "Synthèse de référence en philosophie de l’esprit et intelligence artificielle",
+      "basis": "Ouvrage publié par Cambridge University Press dans la collection universitaire Elements in Philosophy and AI. Il propose une synthèse structurée des débats philosophiques et scientifiques sur la conscience artificielle, en confrontant les théories de la conscience aux architectures contemporaines d’intelligence artificielle et aux critères d’attribution d’une expérience subjective.",
       "titleSpecificSources": [
         "schwitzgebel_cambridge_ai"
       ],
@@ -3705,6 +4136,275 @@
         }
       ],
       "assessment": "Ouvrage de recherche universitaire directement pertinent pour analyser les formes non marchandes de production de l’innovation. Il apporte un cadre théorique et des données empiriques sur le rôle des utilisateurs dans le développement et la diffusion de nouvelles pratiques et technologies."
+    },
+    {
+      "id": "rec-77",
+      "bookId": 77,
+      "classification": "research_essay",
+      "label": "Essai d’économie politique d’un lauréat du prix Nobel",
+      "basis": "Publié par W. W. Norton, l’ouvrage présente l’analyse de Paul Krugman sur la Grande Récession et les politiques économiques permettant de relancer l’activité. Le prix Nobel d’économie de l’auteur et son parcours de recherche sont documentés par Princeton et le CUNY Graduate Center.",
+      "titleSpecificSources": [
+        "krugman_end_depression_norton",
+        "krugman_nobel_princeton"
+      ],
+      "recognitionEvidence": [
+        {
+          "type": "academic_publisher",
+          "detail": "W. W. Norton présente le livre comme un appel à l’action fondé sur l’analyse de la Grande Récession et des moyens de rétablir une reprise économique forte.",
+          "sourceId": "krugman_end_depression_norton"
+        }
+      ],
+      "assessment": "Un ouvrage accessible pour comprendre les mécanismes macroéconomiques de la crise financière et les choix de politique économique qui permettent de soutenir l’emploi, la demande et la reprise."
+    },
+    {
+      "id": "rec-78",
+      "bookId": 78,
+      "classification": "research_monograph",
+      "label": "Ouvrage majeur d’économie politique des médias",
+      "basis": "Publié initialement en 1988, l’ouvrage est édité par Pantheon et figure au catalogue de Penguin Random House. L’éditeur présente le modèle de propagande développé par Herman et Chomsky et les études de cas qui structurent leur analyse.",
+      "titleSpecificSources": [
+        "manufacturing_consent_prh"
+      ],
+      "recognitionEvidence": [
+        {
+          "type": "academic_publisher",
+          "detail": "La notice éditoriale présente le modèle de propagande et les études de cas consacrées à la couverture médiatique des conflits, des élections et des enjeux internationaux.",
+          "sourceId": "manufacturing_consent_prh"
+        }
+      ],
+      "assessment": "Une référence centrale pour analyser les liens entre structure économique des médias, pouvoir politique, hiérarchisation de l’information et construction du débat public."
+    },
+    {
+      "id": "rec-79",
+      "bookId": 79,
+      "classification": "literary_work",
+      "label": "Saga dystopique internationale à succès",
+      "basis": "Le site officiel de la saga et Scholastic documentent le succès international de Hunger Games, ses adaptations et sa diffusion mondiale. Les trois romans de la trilogie originale sont devenus des best-sellers du New York Times.",
+      "titleSpecificSources": [
+        "hunger_games_official",
+        "collins_scholastic"
+      ],
+      "recognitionEvidence": [
+        {
+          "type": "bestseller",
+          "detail": "Le site officiel de la saga indique que le premier roman est resté plus de 260 semaines consécutives dans la liste des best-sellers du New York Times et que les quatre romans de l’univers Hunger Games ont dépassé cent millions d’exemplaires en circulation.",
+          "sourceId": "hunger_games_official"
+        },
+        {
+          "type": "publisher_recognition",
+          "detail": "Scholastic présente les trois romans de la trilogie comme des best-sellers du New York Times et souligne leur diffusion internationale.",
+          "sourceId": "collins_scholastic"
+        }
+      ],
+      "assessment": "Une grande dystopie contemporaine qui donne à lire les mécanismes de l’autoritarisme, de la propagande et de la résistance collective à travers une fiction puissante et accessible."
+    },
+    {
+      "id": "rec-80",
+      "bookId": 80,
+      "classification": "research_monograph",
+      "label": "Grande enquête de sociologie des élites et de l’éducation",
+      "basis": "Publié aux Éditions de Minuit en 1989 dans la collection Le sens commun, l’ouvrage compte 576 pages et mobilise statistiques, enquêtes et documents pour étudier les grandes écoles et les élites d’État.",
+      "titleSpecificSources": [
+        "bourdieu_noblesse_minuit",
+        "bourdieu_college_france"
+      ],
+      "recognitionEvidence": [
+        {
+          "type": "academic_publisher",
+          "detail": "Les Éditions de Minuit présentent l’ouvrage, son sous-titre, sa date de publication et son contenu consacré aux grandes écoles et à l’esprit de corps.",
+          "sourceId": "bourdieu_noblesse_minuit"
+        }
+      ],
+      "assessment": "Une enquête de référence pour comprendre la formation des élites, le pouvoir des institutions scolaires et les mécanismes de reproduction des hiérarchies sociales."
+    },
+    {
+      "id": "rec-81",
+      "bookId": 81,
+      "classification": "research_monograph",
+      "label": "Ouvrage fondateur de sociologie de l’éducation",
+      "basis": "Les Éditions de Minuit présentent l’ouvrage de 1970 comme la synthèse théorique de recherches empiriques dont Les Héritiers constituait une première étape. La notice éditoriale détaille les enquêtes mobilisées sur la pédagogie, la culture et les diplômes.",
+      "titleSpecificSources": [
+        "bourdieu_reproduction_minuit",
+        "bourdieu_college_france",
+        "passeron_minuit_bio"
+      ],
+      "recognitionEvidence": [
+        {
+          "type": "academic_publisher",
+          "detail": "La notice des Éditions de Minuit confirme les auteurs, l’édition de 1970 et la construction de la théorie à partir d’enquêtes empiriques sur le système d’enseignement.",
+          "sourceId": "bourdieu_reproduction_minuit"
+        }
+      ],
+      "assessment": "Un texte central pour comprendre comment l’institution scolaire participe à la transmission des hiérarchies sociales et à la légitimation des inégalités."
+    },
+    {
+      "id": "rec-82",
+      "bookId": 82,
+      "classification": "research_monograph",
+      "label": "Enquête fondatrice sur les inégalités scolaires et culturelles",
+      "basis": "Les Éditions de Minuit identifient l’ouvrage, publié en 1964, ses deux auteurs et son objet : les étudiants et la culture. Le CNRS rappelle sa contribution à l’analyse du rôle de l’école dans la reproduction et la légitimation des inégalités.",
+      "titleSpecificSources": [
+        "bourdieu_heritiers_minuit",
+        "bourdieu_college_france",
+        "passeron_bnf"
+      ],
+      "recognitionEvidence": [
+        {
+          "type": "academic_publisher",
+          "detail": "La notice des Éditions de Minuit confirme l’édition originale de 1964, les deux auteurs et le sujet de l’enquête.",
+          "sourceId": "bourdieu_heritiers_minuit"
+        },
+        {
+          "type": "institutional_recognition",
+          "detail": "Le CNRS présente Les Héritiers comme l’un des ouvrages dans lesquels Bourdieu et Passeron ont mis en évidence le rôle de l’école dans la reproduction et la légitimation des inégalités.",
+          "sourceId": "bourdieu_college_france"
+        }
+      ],
+      "assessment": "Un classique de la sociologie de l’éducation, essentiel pour comprendre les rapports entre héritage culturel, réussite universitaire et reproduction des inégalités."
+    },
+    {
+      "id": "rec-83",
+      "bookId": 83,
+      "classification": "research_essay",
+      "label": "Synthèse comparative de science politique",
+      "basis": "La deuxième édition est publiée par les Presses de l’Université du Québec en 2023. L’éditeur présente l’ouvrage comme une synthèse comparative destinée au grand public et aux étudiants en science politique, organisée autour de onze familles et courants idéologiques.",
+      "titleSpecificSources": [
+        "parenteau_book_puq",
+        "danic_parenteau_cmrsj",
+        "ian_parenteau_cmrsj"
+      ],
+      "recognitionEvidence": [
+        {
+          "type": "academic_publisher",
+          "detail": "Les Presses de l’Université du Québec documentent la deuxième édition, les deux auteurs, le contenu comparatif et le public visé.",
+          "sourceId": "parenteau_book_puq"
+        }
+      ],
+      "assessment": "Une excellente porte d’entrée pour cartographier les idéologies politiques, saisir leurs concepts fondamentaux et comprendre les lignes de partage du débat gauche-droite."
+    },
+    {
+      "id": "rec-84",
+      "bookId": 84,
+      "classification": "research_essay",
+      "label": "Essai d’économie politique sur les idées économiques persistantes",
+      "basis": "Édité en français par Flammarion en 2020 sous le titre Lutter contre les zombies, le livre traduit et adapte Arguing with Zombies. La présentation de l’éditeur détaille ses analyses des politiques d’austérité, de la fiscalité, de la protection sociale et du débat politique américain.",
+      "titleSpecificSources": [
+        "krugman_lutter_flammarion",
+        "krugman_cuny"
+      ],
+      "recognitionEvidence": [
+        {
+          "type": "publisher_recognition",
+          "detail": "Flammarion présente l’édition française, sa date de publication et les grands thèmes économiques et politiques abordés.",
+          "sourceId": "krugman_lutter_flammarion"
+        }
+      ],
+      "assessment": "Un guide vivant et documenté pour repérer les raisonnements économiques récurrents, confronter les discours aux faits et comprendre les enjeux politiques des choix budgétaires et sociaux."
+    },
+    {
+      "id": "rec-85",
+      "bookId": 85,
+      "classification": "research_essay",
+      "label": "Essai de politique économique sur la sortie de crise",
+      "basis": "Publié en français chez Flammarion, l’ouvrage expose le diagnostic de Paul Krugman sur la crise mondiale et les mesures de relance qu’il préconise. Les notices éditoriales et bibliographiques confirment l’édition française et son contenu.",
+      "titleSpecificSources": [
+        "krugman_sortez_flammarion",
+        "krugman_nobel_princeton"
+      ],
+      "recognitionEvidence": [
+        {
+          "type": "publisher_catalogue",
+          "detail": "Le catalogue Flammarion répertorie l’édition française et la présente dans les ouvrages de Paul Krugman consacrés à l’économie.",
+          "sourceId": "krugman_sortez_flammarion"
+        }
+      ],
+      "assessment": "Une lecture accessible pour comprendre les ressorts de la crise financière et découvrir un programme keynésien de relance centré sur l’emploi, la demande et la réduction des inégalités."
+    },
+    {
+      "id": "rec-86",
+      "bookId": 86,
+      "classification": "independent_essay",
+      "label": "Satire philosophique et scientifique devenue phénomène culturel",
+      "basis": "Publié par Villard, filiale du groupe Penguin Random House, l’ouvrage expose la création du pastafarisme et sa réponse parodique aux arguments du dessein intelligent. L’éditeur confirme l’auteur, le titre et la diffusion de l’ouvrage.",
+      "titleSpecificSources": [
+        "pastafarian_prh"
+      ],
+      "recognitionEvidence": [
+        {
+          "type": "publisher_recognition",
+          "detail": "Penguin Random House présente le livre comme le manifeste humoristique du mouvement pastafarien et décrit son dialogue satirique avec le créationnisme et le dessein intelligent.",
+          "sourceId": "pastafarian_prh"
+        }
+      ],
+      "assessment": "Une satire inventive qui utilise l’humour et le raisonnement par l’absurde pour défendre la démarche scientifique et stimuler la réflexion sur les critères de connaissance."
+    },
+    {
+      "id": "rec-87",
+      "bookId": 87,
+      "classification": "research_essay",
+      "label": "Essai d’économie politique d’un lauréat du prix Nobel",
+      "basis": "Publié par W. W. Norton en 2012, le livre est présenté comme une analyse des mécanismes économiques, politiques et sociaux qui entretiennent les inégalités, accompagnée de propositions de réforme. Joseph E. Stiglitz est professeur à Columbia et lauréat du prix Nobel d’économie 2001.",
+      "titleSpecificSources": [
+        "stiglitz_price_norton",
+        "stiglitz_columbia_bio"
+      ],
+      "recognitionEvidence": [
+        {
+          "type": "academic_publisher",
+          "detail": "W. W. Norton présente l’ouvrage, son sous-titre et son analyse du cercle vicieux des inégalités aux États-Unis.",
+          "sourceId": "stiglitz_price_norton"
+        }
+      ],
+      "assessment": "Un ouvrage majeur pour comprendre les mécanismes qui transforment les inégalités économiques en pouvoir politique et pour explorer les politiques capables de rétablir une société plus équitable."
+    },
+    {
+      "id": "rec-88",
+      "bookId": 88,
+      "classification": "research_essay",
+      "label": "Essai de philosophie politique distingué parmi les livres de l’année",
+      "basis": "Publié par Farrar, Straus and Giroux en 2020, l’ouvrage a été désigné livre de l’année par The Times Literary Supplement, New Statesman et Bloomberg, et retenu par The Guardian parmi ses meilleurs livres d’idées. Harvard documente le parcours de Michael Sandel comme professeur de philosophie politique.",
+      "titleSpecificSources": [
+        "sandel_merit_macmillan",
+        "sandel_harvard"
+      ],
+      "recognitionEvidence": [
+        {
+          "type": "book_of_the_year",
+          "detail": "L’éditeur recense les sélections parmi les livres de l’année par The Times Literary Supplement, New Statesman, Bloomberg et The Guardian.",
+          "sourceId": "sandel_merit_macmillan"
+        },
+        {
+          "type": "academic_profile",
+          "detail": "Harvard présente Michael Sandel comme professeur de philosophie politique et répertorie l’ouvrage parmi ses livres consacrés à la justice, à la démocratie et au bien commun.",
+          "sourceId": "sandel_harvard"
+        }
+      ],
+      "assessment": "Une contribution marquante au débat contemporain sur la méritocratie, les inégalités et le bien commun, qui remet la dignité du travail et la solidarité au centre de la réflexion démocratique."
+    },
+    {
+      "id": "rec-89",
+      "bookId": 89,
+      "classification": "research_monograph",
+      "label": "Grande enquête historique et quantitative sur le vote et les inégalités",
+      "basis": "Publié au Seuil en 2023, l’ouvrage compte 851 pages et est catalogué par la BnF sous les thèmes de la sociologie électorale et de l’histoire des clivages politiques en France. Le site compagnon met à disposition les données communales et des centaines de cartes, graphiques et tableaux interactifs.",
+      "titleSpecificSources": [
+        "cage_piketty_bnf",
+        "cage_piketty_site",
+        "cage_sciencespo"
+      ],
+      "recognitionEvidence": [
+        {
+          "type": "institutional_bibliography",
+          "detail": "La BnF confirme le titre, les deux auteurs, l’éditeur, la date de publication et les domaines de la sociologie électorale et de l’histoire des clivages politiques.",
+          "sourceId": "cage_piketty_bnf"
+        },
+        {
+          "type": "research_dataset",
+          "detail": "Le site compagnon présente le corpus de données électorales et socio-économiques couvrant plus de deux siècles et donne accès aux données communales ainsi qu’à des visualisations interactives.",
+          "sourceId": "cage_piketty_site"
+        }
+      ],
+      "assessment": "Une enquête historique et quantitative exceptionnelle pour comprendre la géographie sociale du vote, la formation des clivages politiques et les transformations des rapports entre inégalités et choix électoraux."
     }
   ],
   "sources": [
@@ -4920,6 +5620,336 @@
       "institution": "MIT Libraries, DSpace",
       "title": "Notice du dépôt institutionnel de la version publiée de Free Innovation",
       "url": "https://dspace.mit.edu/entities/publication/645f4c10-ca97-4196-9cf1-2a8a31fe5392"
+    },
+    {
+      "id": "krugman_cuny",
+      "institution": "CUNY Graduate Center / Stone Center",
+      "title": "Profil institutionnel de Paul Krugman",
+      "url": "https://stonecenter.gc.cuny.edu/people/krugman-paul/"
+    },
+    {
+      "id": "krugman_nobel_princeton",
+      "institution": "Princeton University",
+      "title": "Annonce de l’attribution du prix Nobel d’économie 2008 à Paul Krugman",
+      "url": "https://www.princeton.edu/news/2008/10/13/princetons-paul-krugman-wins-nobel-economics-0"
+    },
+    {
+      "id": "krugman_end_depression_norton",
+      "institution": "W. W. Norton",
+      "title": "Présentation éditoriale de End This Depression Now!",
+      "url": "https://wwnorton.co.uk/books/9780393345087-end-this-depression-now-1c9d1607-71e6-4c1e-81aa-c5c4ce2ca791"
+    },
+    {
+      "id": "krugman_lutter_flammarion",
+      "institution": "Éditions Flammarion",
+      "title": "Présentation éditoriale de Lutter contre les zombies",
+      "url": "https://editions.flammarion.com/web/index.php/lutter-contre-les-zombies/9782081506015"
+    },
+    {
+      "id": "krugman_sortez_flammarion",
+      "institution": "Éditions Flammarion",
+      "title": "Catalogue de Paul Krugman et présentation de Sortez-nous de cette crise… maintenant !",
+      "url": "https://editions.flammarion.com/Auteurs/krugman-paul"
+    },
+    {
+      "id": "manufacturing_consent_prh",
+      "institution": "Penguin Random House",
+      "title": "Présentation éditoriale de Manufacturing Consent",
+      "url": "https://www.penguinrandomhouse.com/books/78912/manufacturing-consent-by-edward-s-herman-and-noam-chomsky/"
+    },
+    {
+      "id": "chomsky_mit",
+      "institution": "Massachusetts Institute of Technology",
+      "title": "Profil institutionnel de Noam Chomsky",
+      "url": "https://linguistics.mit.edu/user/chomsky/"
+    },
+    {
+      "id": "collins_scholastic",
+      "institution": "Scholastic",
+      "title": "Biographie éditoriale de Suzanne Collins",
+      "url": "https://www.scholastic.com/teachers/teaching-tools/articles/authors/suzanne-collins.html"
+    },
+    {
+      "id": "hunger_games_official",
+      "institution": "The Hunger Games – site officiel",
+      "title": "Biographie de Suzanne Collins et présentation de la saga",
+      "url": "https://www.thehungergames.com/bio"
+    },
+    {
+      "id": "bourdieu_college_france",
+      "institution": "Collège de France",
+      "title": "Biographie et carrière de Pierre Bourdieu",
+      "url": "https://www.college-de-france.fr/fr/personne/pierre-bourdieu"
+    },
+    {
+      "id": "bourdieu_noblesse_minuit",
+      "institution": "Éditions de Minuit",
+      "title": "Présentation éditoriale de La Noblesse d’État",
+      "url": "https://www.leseditionsdeminuit.fr/livre-La_Noblesse_d%E2%80%99%C3%89tat-1961-1-1-0-1.html"
+    },
+    {
+      "id": "bourdieu_reproduction_minuit",
+      "institution": "Éditions de Minuit",
+      "title": "Présentation éditoriale de La Reproduction",
+      "url": "https://www.leseditionsdeminuit.fr/livre-La_Reproduction-1952-1-1-0-1.html"
+    },
+    {
+      "id": "bourdieu_heritiers_minuit",
+      "institution": "Éditions de Minuit",
+      "title": "Présentation éditoriale de Les Héritiers",
+      "url": "https://www.leseditionsdeminuit.fr/livre-Les_H%C3%A9ritiers-1950-1-1-0-1.html"
+    },
+    {
+      "id": "passeron_minuit_bio",
+      "institution": "Éditions de Minuit",
+      "title": "Biographie et bibliographie de Jean-Claude Passeron",
+      "url": "https://www.leseditionsdeminuit.fr/auteur-Jean_Claude_Passeron-1495-1-1-0-1.html"
+    },
+    {
+      "id": "passeron_bnf",
+      "institution": "Bibliothèque nationale de France",
+      "title": "Hommage biographique à Jean-Claude Passeron (1930-2026)",
+      "url": "https://www.bnf.fr/fr/actualites/deces-de-jean-claude-passeron-1930-2026"
+    },
+    {
+      "id": "parenteau_book_puq",
+      "institution": "Presses de l’Université du Québec",
+      "title": "Présentation éditoriale de Les idéologies politiques, 2e édition",
+      "url": "https://www.puq.ca/catalogue/series/les-ideologies-politiques-edition-4246.html"
+    },
+    {
+      "id": "danic_parenteau_cmrsj",
+      "institution": "Collège militaire royal de Saint-Jean",
+      "title": "Profil institutionnel de Danic Parenteau",
+      "url": "https://www.cmrsj-rmcsj.forces.gc.ca/cp-fs/parenteaud-fra.asp"
+    },
+    {
+      "id": "ian_parenteau_cmrsj",
+      "institution": "Collège militaire royal de Saint-Jean",
+      "title": "Profil institutionnel d’Ian Parenteau",
+      "url": "https://www.cmrsj-rmcsj.forces.gc.ca/cp-fs/parenteaui-fra.asp"
+    },
+    {
+      "id": "pastafarian_prh",
+      "institution": "Penguin Random House",
+      "title": "Présentation éditoriale de The Gospel of the Flying Spaghetti Monster",
+      "url": "https://www.penguinrandomhouse.com/books/78393/the-gospel-of-the-flying-spaghetti-monster-by-bobby-henderson/"
+    },
+    {
+      "id": "stiglitz_price_norton",
+      "institution": "W. W. Norton",
+      "title": "Présentation éditoriale de The Price of Inequality",
+      "url": "https://wwnorton.co.uk/books/9780393345063-the-price-of-inequality"
+    },
+    {
+      "id": "stiglitz_columbia_bio",
+      "institution": "Columbia Business School",
+      "title": "Biographie institutionnelle de Joseph E. Stiglitz",
+      "url": "https://business.columbia.edu/stiglitz/about"
+    },
+    {
+      "id": "sandel_harvard",
+      "institution": "Harvard Law School",
+      "title": "Profil institutionnel de Michael J. Sandel",
+      "url": "https://hls.harvard.edu/faculty/michael-j-sandel/"
+    },
+    {
+      "id": "sandel_merit_macmillan",
+      "institution": "Macmillan / Farrar, Straus and Giroux",
+      "title": "Présentation éditoriale de The Tyranny of Merit",
+      "url": "https://us.macmillan.com/books/9780374720995/thetyrannyofmerit/"
+    },
+    {
+      "id": "cage_piketty_bnf",
+      "institution": "Bibliothèque nationale de France",
+      "title": "Notice bibliographique de Une histoire du conflit politique",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb473213562"
+    },
+    {
+      "id": "cage_piketty_site",
+      "institution": "Julia Cagé et Thomas Piketty",
+      "title": "Site de données et de présentation de Une histoire du conflit politique",
+      "url": "https://unehistoireduconflitpolitique.fr/apropos.html"
+    },
+    {
+      "id": "cage_sciencespo",
+      "institution": "Sciences Po",
+      "title": "Profil de recherche de Julia Cagé",
+      "url": "https://www.sciencespo.fr/recherche/fr/annuaire/cage-julia/"
+    },
+    {
+      "id": "stiglitz_royal_society",
+      "institution": "The Royal Society",
+      "title": "Biographie et distinctions de Joseph E. Stiglitz",
+      "url": "https://royalsociety.org/people/joseph-stiglitz-12354/"
+    },
+    {
+      "id": "chang_soas",
+      "institution": "SOAS University of London",
+      "title": "Biographie et travaux de Ha-Joon Chang",
+      "url": "https://www.soas.ac.uk/about/ha-joon-chang"
+    },
+    {
+      "id": "chang_awards",
+      "institution": "Ha-Joon Chang",
+      "title": "Liste des distinctions de Ha-Joon Chang",
+      "url": "https://hajoonchang.net/awards"
+    },
+    {
+      "id": "dehaene_college_france",
+      "institution": "Collège de France",
+      "title": "Biographie et distinctions scientifiques de Stanislas Dehaene",
+      "url": "https://www.college-de-france.fr/fr/personne/stanislas-dehaene"
+    },
+    {
+      "id": "kahneman_princeton",
+      "institution": "Princeton University",
+      "title": "Biographie et distinctions de Daniel Kahneman",
+      "url": "https://dof.princeton.edu/people/daniel-kahneman"
+    },
+    {
+      "id": "chomsky_kyoto",
+      "institution": "Kyoto Prize",
+      "title": "Notice du prix Kyoto 1988 décerné à Noam Chomsky",
+      "url": "https://www.kyotoprize.org/en/laureates/avram_noam_chomsky/"
+    },
+    {
+      "id": "chomsky_franklin",
+      "institution": "The Franklin Institute",
+      "title": "Benjamin Franklin Medal 1999 décernée à Noam Chomsky",
+      "url": "https://fi.edu/en/awards/laureates/noam-chomsky"
+    },
+    {
+      "id": "chomsky_british_academy",
+      "institution": "The British Academy",
+      "title": "Notice de Noam Chomsky, membre international",
+      "url": "https://www.thebritishacademy.ac.uk/fellows/profiles/noam-chomsky-FBA/"
+    },
+    {
+      "id": "atwood_bio",
+      "institution": "Margaret Atwood",
+      "title": "Biographie et distinctions de Margaret Atwood",
+      "url": "https://margaretatwood.ca/biography/"
+    },
+    {
+      "id": "atwood_awards",
+      "institution": "Margaret Atwood",
+      "title": "Liste des prix et distinctions de Margaret Atwood",
+      "url": "https://margaretatwood.ca/awards-recognitions/"
+    },
+    {
+      "id": "snyder_american_academy",
+      "institution": "American Academy in Berlin",
+      "title": "Biographie et distinctions de Timothy Snyder",
+      "url": "https://www.americanacademy.de/people/timothy-snyder/"
+    },
+    {
+      "id": "butler_estate_awards",
+      "institution": "Octavia E. Butler Estate",
+      "title": "Biographie et distinctions littéraires d’Octavia E. Butler",
+      "url": "https://www.octaviabutler.com/theauthor"
+    },
+    {
+      "id": "zucman_clark",
+      "institution": "American Economic Association",
+      "title": "Palmarès de la médaille John Bates Clark",
+      "url": "https://www.aeaweb.org/about-aea/honors-awards/bates-clark/"
+    },
+    {
+      "id": "zucman_cepr_award",
+      "institution": "Centre for Economic Policy Research",
+      "title": "Annonce de la médaille John Bates Clark 2023 attribuée à Gabriel Zucman",
+      "url": "https://cepr.org/about/news/gabriel-zucman-awarded-aea-john-bates-clark-medal"
+    },
+    {
+      "id": "eco_asturias",
+      "institution": "Fundación Princesa de Asturias",
+      "title": "Prix Prince des Asturies de communication et humanités 2000 décerné à Umberto Eco",
+      "url": "https://www.fpa.es/en/princess-of-asturias-awards/laureates/2000-umberto-eco/"
+    },
+    {
+      "id": "eco_turin_cv",
+      "institution": "Università degli Studi di Torino",
+      "title": "Curriculum vitae et distinctions d’Umberto Eco",
+      "url": "https://www.unito.it/sites/default/files/6curriculum_vitae_di_umberto_eco.pdf"
+    },
+    {
+      "id": "hobsbawm_balzan",
+      "institution": "Fondazione Internazionale Premio Balzan",
+      "title": "Prix Balzan 2003 décerné à Eric Hobsbawm",
+      "url": "https://www.balzan.org/en/prizewinners/eric-hobsbawm"
+    },
+    {
+      "id": "sandel_berggruen",
+      "institution": "Berggruen Institute",
+      "title": "Prix Berggruen 2025 décerné à Michael Sandel",
+      "url": "https://berggruen.org/laureates/michael-sandel"
+    },
+    {
+      "id": "dewaal_emory",
+      "institution": "Emory University",
+      "title": "Hommage institutionnel et biographie scientifique de Frans de Waal",
+      "url": "https://news.emory.edu/features/2024/03/emory-primatologist-frans-de-waal-remembered-bringing-apes-little-closer-humans"
+    },
+    {
+      "id": "dewaal_amacad",
+      "institution": "American Academy of Arts and Sciences",
+      "title": "Notice de Frans B. M. de Waal, membre élu en 2008",
+      "url": "https://www.amacad.org/person/frans-bm-de-waal"
+    },
+    {
+      "id": "hobsbawm_british_academy",
+      "institution": "The British Academy",
+      "title": "Hommage à Eric Hobsbawm et distinctions",
+      "url": "https://www.thebritishacademy.ac.uk/documents/1528/10_Hobsbawn_1820.pdf"
+    },
+    {
+      "id": "camerer_caltech",
+      "institution": "California Institute of Technology",
+      "title": "Profil et distinctions de Colin F. Camerer",
+      "url": "https://www.hss.caltech.edu/people/colin-f-camerer"
+    },
+    {
+      "id": "camerer_macarthur",
+      "institution": "MacArthur Foundation",
+      "title": "Colin Camerer, MacArthur Fellow 2013",
+      "url": "https://www.macfound.org/fellows/class-of-2013/colin-camerer"
+    },
+    {
+      "id": "fehr_uzh",
+      "institution": "University of Zurich",
+      "title": "Profil scientifique et distinctions d’Ernst Fehr",
+      "url": "https://www.econ.uzh.ch/en/people/faculty/fehr.html"
+    },
+    {
+      "id": "henrich_harvard_awards",
+      "institution": "Harvard University",
+      "title": "Biographie et distinctions de Joseph Henrich",
+      "url": "https://henrich.fas.harvard.edu/awards"
+    },
+    {
+      "id": "henrich_nas_carty",
+      "institution": "National Academy of Sciences",
+      "title": "Prix John J. Carty 2026 décerné à Joseph Henrich",
+      "url": "https://www.nasonline.org/award/john-j-carty-award-for-the-advancement-of-science/"
+    },
+    {
+      "id": "chalmers_cv",
+      "institution": "David J. Chalmers",
+      "title": "Curriculum vitae et distinctions de David J. Chalmers",
+      "url": "https://consc.net/cv.html"
+    },
+    {
+      "id": "gene_sharp_right_livelihood",
+      "institution": "Right Livelihood",
+      "title": "Notice officielle de Gene Sharp, lauréat 2012",
+      "url": "https://rightlivelihood.org/the-change-makers/find-a-laureate/gene-sharp/"
+    },
+    {
+      "id": "stiglitz_ens_lyon",
+      "institution": "École normale supérieure de Lyon",
+      "title": "Biographie et distinctions de Joseph E. Stiglitz",
+      "url": "https://www.ens-lyon.fr/actualite/recherche/joseph-e-stiglitz-economiste-americain"
     }
   ],
   "editorialMethod": {
@@ -4950,7 +5980,7 @@
   },
   "auditReport": {
     "catalogue": "CONTRECHAMP",
-    "booksPreserved": "Les 75 notices existantes sont conservées ; la notice 76-Free Innovation reste ajoutée. Aucun ID 13 n’a été inventé.",
+    "booksPreserved": "Les 75 notices précédentes sont conservées ; les notices 77 à 89 sont ajoutées. Aucun ID 13 n’a été inventé.",
     "bookIds": [
       1,
       2,
@@ -5026,11 +6056,24 @@
       73,
       74,
       75,
-      76
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89
     ],
-    "authorProfiles": 75,
-    "bookRecognitionNotices": 75,
-    "sourceRecords": 201,
+    "authorProfiles": 86,
+    "bookRecognitionNotices": 88,
+    "sourceRecords": 256,
     "structuralChanges": [
       "Ajout de 76-Free Innovation.pdf comme notice 76, sans renuméroter les notices existantes.",
       "Ajout de authorityProfiles, recognition, sources, editorialMethod et auditReport.",
@@ -5046,20 +6089,34 @@
       "Enrichissement approfondi des IDs 58 à 62 : descriptions spécifiques, profils d’autorité et notices de reconnaissance distinctes, avec distinction explicite entre synthèse indépendante, théorie critique, essai scientifique et ouvrage collectif universitaire.",
       "Enrichissement approfondi des IDs 68 à 72 : descriptions spécifiques, profils d’autorité et notices de reconnaissance documentées ; correction de l’attribution de l’ID 70, Pourquoi nous coopérons, à Michael Tomasello (et non Frans de Waal), confirmée par les Presses universitaires de Rennes.",
       "Enrichissement final des IDs 14 et 73 à 76 : descriptions spécifiques, profils d’autorité et notices de reconnaissance documentées ; ajout des profils d’Eric Hobsbawm et Terence Ranger ; complétion des sources propres aux titres et clôture de l’audit des 75 livres présents.",
-      "Correction de l’ID 58 : format EPUB confirmé par l’utilisateur ; retrait de la référence orpheline 13 de la catégorie Éducation et apprentissage, car elle correspondait à un notebook Python et non à un livre."
+      "Correction de l’ID 58 : format EPUB confirmé par l’utilisateur ; retrait de la référence orpheline 13 de la catégorie Éducation et apprentissage, car elle correspondait à un notebook Python et non à un livre.",
+      "Ajout des notices 77 à 89 : 13 livres, 11 nouveaux profils d’auteurs (réutilisation des profils existants de Thomas Piketty et Joseph E. Stiglitz), 13 notices de reconnaissance et sources éditoriales et institutionnelles associées."
     ],
     "itemsToCheckAgainstOriginalFiles": [],
-    "validation": "JSON relu par parseur ; 75 IDs de livres uniques ; 75 notices de reconnaissance ; toutes les références recognitionId, authorProfileIds, titleSpecificSources, sources des profils et sourceId des éléments de reconnaissance sont résolues. Les identifiants, catégories, relations et 201 références de sources sont conservés.",
-    "originalBooksInSource": 74,
+    "validation": "JSON relu par parseur ; 88 IDs de livres uniques ; 86 profils d’auteurs ; 88 notices de reconnaissance ; références des profils et notices vérifiées.",
+    "originalBooksInSource": 75,
     "newBooksAdded": [
-      76
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89
     ],
-    "finalBooks": 75,
-    "titleSpecificSourceCoverage": "75 notices sur 75 disposent d’au moins une source propre au titre dans cette version.",
-    "authorProfileCoverage": "67 notices sont associées à au moins un profil d’auteur documenté.",
-    "correctionNote": "Révision éditoriale exhaustive des champs textuels des 75 notices de livres, des 75 profils d’auteurs, des 75 notices de reconnaissance, des 201 références de sources et des éléments de méthode et d’audit. Suppression des précautions génériques et formulations inutilement dépréciatives ; conservation des informations factuelles sur les ouvrages, leurs auteurs, leurs apports et leur réception.",
-    "lastTargetedRevision": "2026-12-31",
-    "progressNote": "Révision éditoriale exhaustive effectuée sur les champs textuels du catalogue : 75 notices de livres, 75 profils d’auteurs, 75 notices de reconnaissance, 201 références de sources, catégories, niveaux, méthode éditoriale et rapport d’audit. Les identifiants, les relations entre notices, les catégories et les références de sources sont conservés.",
+    "finalBooks": 88,
+    "titleSpecificSourceCoverage": "88 notices sur 88 disposent d’au moins une source propre au titre.",
+    "authorProfileCoverage": "80 notices sont associées à au moins un profil d’auteur documenté.",
+    "correctionNote": "Révision éditoriale du catalogue et ajout des livres 77 à 89. Présentation positive et vendeuse des ouvrages et des apports des auteurs, avec compétences et réception documentées par des sources identifiables.",
+    "lastTargetedRevision": "2027-01-01",
+    "progressNote": "Enrichissement effectué sur 88 notices de livres, 86 profils d’auteurs, 88 notices de reconnaissance et 256 références de sources.",
     "completedBookIds": [
       1,
       2,
@@ -5135,9 +6192,24 @@
       73,
       74,
       75,
-      76
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89
     ],
     "remainingBookIds": [],
-    "completionStatus": "complete"
+    "completionStatus": "complete",
+    "sourcesCount": 256,
+    "editorialRevision2027": "Relecture intégrale des profils d’auteurs et des notices de reconnaissance ; distinctions prestigieuses mises en évidence lorsqu’elles sont documentées ; suppression des formulations défensives et des réserves éditoriales dévalorisantes."
   }
 }
