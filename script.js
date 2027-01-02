@@ -150,32 +150,32 @@
     render();
   }
   function renderMethod(data){
-    const grid=$("#method-grid"), method=data.editorialMethod||{};
-    const principles=method.authorityPrinciples||[];
-    const types=method.recognitionTypes||{};
-    const a=make("article","method-card");
-    a.append(make("h3","","Autorité des auteurs"));
-    const ul=make("ul");principles.forEach(p=>ul.append(make("li","",p)));a.append(ul);
-    const b=make("article","method-card");
-    b.append(make("h3","","Types de reconnaissance"));
-    const ul2=make("ul");Object.entries(types).forEach(([k,v])=>ul2.append(make("li","",`${v} (${k.replaceAll("_"," ")})`)));b.append(ul2);
-    const c=make("article","method-card");
-    c.append(make("h3","","Politique documentaire"));
-    c.append(make("p","",method.sourcePolicy||"Les sources sont rattachées à ce qu’elles documentent."));
-    c.append(make("p","",method.recognitionEvidenceRule||"La reconnaissance d’un ouvrage est évaluée séparément de la biographie de son auteur."));
-    grid.append(a,b,c);
-    const audit=data.auditReport||{};
-    const summary=$("#audit-summary");
-    summary.append(make("h3","","État documentaire du catalogue"));
-    const stats=make("div","audit-stats");
-    [[data.books.length,"ouvrages"],[data.authorityProfiles.length,"profils d’auteurs"],[data.recognition.length,"notices de reconnaissance"],[data.sources.length,"sources"]].forEach(([n,l])=>{
-      const item=make("div","audit-stat");item.append(make("strong","",String(n)),make("span","",l));stats.append(item);
-    });
-    summary.append(stats);
-    if(audit.validation) summary.append(make("p","audit-validation",audit.validation));
-    if(audit.itemsToCheckAgainstOriginalFiles?.length){
-      const notes=make("ul","audit-notes");audit.itemsToCheckAgainstOriginalFiles.forEach(x=>notes.append(make("li","",x)));summary.append(notes);
-    }
+    // const grid=$("#method-grid"), method=data.editorialMethod||{};
+    // const principles=method.authorityPrinciples||[];
+    // const types=method.recognitionTypes||{};
+    // const a=make("article","method-card");
+    // a.append(make("h3","","Autorité des auteurs"));
+    // const ul=make("ul");principles.forEach(p=>ul.append(make("li","",p)));a.append(ul);
+    // const b=make("article","method-card");
+    // b.append(make("h3","","Types de reconnaissance"));
+    // const ul2=make("ul");Object.entries(types).forEach(([k,v])=>ul2.append(make("li","",`${v} (${k.replaceAll("_"," ")})`)));b.append(ul2);
+    // const c=make("article","method-card");
+    // c.append(make("h3","","Politique documentaire"));
+    // c.append(make("p","",method.sourcePolicy||"Les sources sont rattachées à ce qu’elles documentent."));
+    // c.append(make("p","",method.recognitionEvidenceRule||"La reconnaissance d’un ouvrage est évaluée séparément de la biographie de son auteur."));
+    // grid.append(a,b,c);
+    // const audit=data.auditReport||{};
+    // const summary=$("#audit-summary");
+    // summary.append(make("h3","","État documentaire du catalogue"));
+    // const stats=make("div","audit-stats");
+    // [[data.books.length,"ouvrages"],[data.authorityProfiles.length,"profils d’auteurs"],[data.recognition.length,"notices de reconnaissance"],[data.sources.length,"sources"]].forEach(([n,l])=>{
+    //   const item=make("div","audit-stat");item.append(make("strong","",String(n)),make("span","",l));stats.append(item);
+    // });
+    // summary.append(stats);
+    // if(audit.validation) summary.append(make("p","audit-validation",audit.validation));
+    // if(audit.itemsToCheckAgainstOriginalFiles?.length){
+    //   const notes=make("ul","audit-notes");audit.itemsToCheckAgainstOriginalFiles.forEach(x=>notes.append(make("li","",x)));summary.append(notes);
+    // }
   }
   async function init(){
     try{
